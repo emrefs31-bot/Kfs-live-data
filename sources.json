@@ -1,6 +1,11 @@
 {
   "prices": [
     [
+      "EPN Game",
+      "https://www.epngame.com/oyun/kung-fu-saga/kung-fu-saga-elmas",
+      "TR"
+    ],
+    [
       "Kabasakal",
       "https://kabasakalonline.com/tr/kung-fu-saga/elmas",
       "unknown"
@@ -11,23 +16,8 @@
       "unknown"
     ],
     [
-      "EPN Game",
-      "https://www.epngame.com/oyun/kung-fu-saga/kung-fu-saga-elmas",
-      "TR"
-    ],
-    [
-      "Epinova",
-      "https://epinovasystems.com/arama?q=kung+fu+saga",
-      "unknown"
-    ],
-    [
       "ByNoGame",
       "https://www.bynogame.com/tr/kung-fu-saga-c-416",
-      "unknown"
-    ],
-    [
-      "Noepin",
-      "https://www.noepin.com/kung-fu-saga-elmas-c-161",
       "unknown"
     ],
     [
@@ -36,8 +26,13 @@
       "unknown"
     ],
     [
-      "UlasGame",
-      "https://ulasgame.com.tr/kung-fu-saga-satin-al",
+      "Oyuneks",
+      "https://www.oyuneks.com/",
+      "unknown"
+    ],
+    [
+      "Oyunfor",
+      "https://www.oyunfor.com/",
       "unknown"
     ],
     [
@@ -46,13 +41,18 @@
       "unknown"
     ],
     [
-      "Zeyrek Store",
-      "https://www.zeyrekstore.com/tr/kung-fu-saga-elmas",
+      "UlasGame",
+      "https://ulasgame.com.tr/kung-fu-saga-satin-al",
       "unknown"
     ],
     [
-      "Mas4games",
-      "https://www.mas4games.com/kung-fu-saga",
+      "Dijipin",
+      "https://www.dijipin.com/",
+      "unknown"
+    ],
+    [
+      "Zeyrek Store",
+      "https://www.zeyrekstore.com/tr/kung-fu-saga-elmas",
       "unknown"
     ]
   ],
@@ -102,5 +102,6 @@
     "akillikiyas.com",
     "oyunfor.com",
     "knightpin.com"
-  ]
+  ],
+  "track_prices": false
 }
