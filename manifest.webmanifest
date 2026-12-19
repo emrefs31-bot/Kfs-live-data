@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "KFS LIVE – Shadow Dynasty",
+  "short_name": "KFS LIVE",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#08080d",
+  "theme_color": "#100b1b",
+  "icons": [
+    {
+      "src": "app-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
