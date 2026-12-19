@@ -229,6 +229,10 @@ def run():
     item['published_at']=prior.get('published_at')
     item['newly_discovered']=bool(previous) and item['code'] not in previous
     item['publication_age']='unknown'
+    if item['code'] in {'11Nov','12Dec','7grmcbiii3nr','minuw6j4mlma'}:
+     item['verified_in_game']=True
+     item['verified_at']='2026-12-19'
+    item['discovered_at']=prior.get('discovered_at') or (item['first_seen_at'] if item['newly_discovered'] else None)
    items.sort(key=lambda r:(not r['newly_discovered'],r['status']!='reported_active',r['code']))
    payload['newly_discovered_items']=[r for r in items if r['newly_discovered']]
    payload['active_items']=[r for r in items if r['status']=='reported_active']
