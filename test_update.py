@@ -74,4 +74,26 @@ class RecoveryTests(unittest.TestCase):
    self.assertEqual(p['source_checks'][0]['reason'],'network_error')
    self.assertEqual(u.load('report.json',{})['status'],'partial')
 
+class WebReviewTests(unittest.TestCase):
+ def test_review_fallback(self):
+  import update as u, tempfile, pathlib
+  from unittest.mock import patch
+  src=['MrGuider','https://www.mrguider.org/codes/kung-fu-saga-codes/','community']
+  review=dict(source=src[1],method='public_web_search',checked_at=u.NOW,page_checked_on=u.DAY,
+              items=[dict(code='NEW777',status='reported_active'),dict(code='bad code',status='reported_active')])
+  cfg=dict(track_prices=False,prices=[],codes=[src],discovery_domains=[],web_reviews={src[0]:review})
+  self.assertEqual([r['code'] for r in u.reviewed_codes(cfg,src)],['NEW777'])
+  with tempfile.TemporaryDirectory() as d, patch.object(u,'ROOT',pathlib.Path(d)), patch.object(u,'fetch',side_effect=u.requests.HTTPError('blocked')):
+   u.save('sources.json',cfg); u.run()
+   item=u.load('codes.json',{})['items'][0]
+   self.assertEqual(item['status'],'reported_active')
+   self.assertFalse(item['verified_in_game'])
+   self.assertEqual(item['sources'][0]['method'],'public_web_search')
+   check=u.load('report.json',{})['checks'][0]
+   self.assertFalse(check['ok'])
+   self.assertEqual(check['web_review']['count'],1)
+   review['checked_at']='2020-01-01T00:00:00+00:00'
+   u.save('sources.json',cfg); u.run()
+   self.assertEqual(u.load('codes.json',{})['items'][0]['status'],'unverified_stale')
+
 if __name__=='__main__': unittest.main()
