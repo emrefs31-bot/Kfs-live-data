@@ -3,7 +3,7 @@ import requests
 from bs4 import BeautifulSoup
 ROOT=pathlib.Path(__file__).parent
 NOW=datetime.datetime.now(datetime.timezone.utc).isoformat(); DAY=NOW[:10]
-UA='KFS-Live-Data/2.1'; S=requests.Session(); S.headers['User-Agent']=UA
+UA='KFS-Live-Data/2.2'; S=requests.Session(); S.headers['User-Agent']=UA
 
 def load(name,default):
  p=ROOT/name; return json.loads(p.read_text()) if p.exists() else default
@@ -28,6 +28,45 @@ def number(s):
   a,b=s.rsplit(sep,1); return float(a.replace(sep,'')+'.'+b) if len(b)<=2 else float(s.replace(sep,''))
  return float(s)
 def prices(s,src,rates):
+ # Keep the established EPN parser; other sources use bounded product blocks.
+ if src[0] != 'EPN Game':
+  return card_prices(s,src,rates)
+ return legacy_prices(s,src,rates)
+
+def card_prices(s,src,rates):
+ name,url,region=src; out={}
+ if not re.search(r'kung\s*fu\s*saga',s.get_text(' ',strip=True),re.I): return []
+ for el in s.find_all(['h1','h2','h3','h4','h5','a','span','div','td','label','button','p']):
+  text=el.get_text(' ',strip=True)
+  m=TITLE.match(text)
+  if not m or len(text)>650: continue
+  qty=int(re.sub(r'\D','',m[1]))
+  if qty not in {66,330,740,1400,2160,3580,7080,15380,38980}: continue
+  for block in [el,*list(el.parents)[:6]]:
+   t=block.get_text(' ',strip=True)
+   if len(t)>1200 or len({re.sub(r'\D','',x[1]) for x in TITLE.finditer(t)})>1: break
+   vals=[]
+   for v in MONEY.finditer(t):
+    cur={'TL':'TRY','₺':'TRY','$':'USD','€':'EUR'}.get((v[1] or v[4]).upper(),(v[1] or v[4]).upper())
+    try: vals.append((number(v[2] or v[3]),cur))
+    except ValueError: pass
+   if not vals: continue
+   amount,cur=vals[0]; old=None
+   if len(set(vals))>1:
+    if name=='Epindigital' and len(vals)==2 and vals[1][1]==cur and vals[1][0]>amount: old=vals[1][0]
+    elif name=='Inovapin' and len(vals)>=2 and vals[1][1]==cur and vals[1][0]>amount and re.search(r'%|indirim',t,re.I): old=vals[1][0]
+    else: break
+   stock='out_of_stock' if re.search(r'stok\s*(?:tükendi|yok)|out of stock|sold out',t,re.I) else 'in_stock' if re.search(r'\bstokta\b|\bin stock\b',t,re.I) else 'unknown'
+   # A purchase button is not proof of stock.
+   rate=rates.get(cur); tl=round(amount*rate,2) if rate else None
+   if amount>0:
+    row={'seller':name,'source':url,'diamonds':qty,'region':region,'stock':stock,'price':amount,'currency':cur,'price_try':tl,'try_per_diamond':round(tl/qty,6) if tl else None,'old_price':old,'discount_pct':round(100*(old-amount)/old,2) if old else None,'observed_at':NOW}
+    score=(stock!='unknown',old is not None)
+    if qty not in out or score>out[qty][0]: out[qty]=(score,row)
+   # Continue to the product card to capture stock, but not another product.
+ return [v[1] for v in out.values()]
+
+def legacy_prices(s,src,rates):
  name,url,region=src; out={}
  for el in s.find_all(['h1','h2','h3','h4','h5','a','span','div','td']):
   t=el.get_text(' ',strip=True); m=TITLE.fullmatch(t) or re.fullmatch(TITLE.pattern+r'\s*[-–]?\s*(?:Global|TR|Türkiye|Onaylı Satıcı)',t,re.I)
@@ -73,14 +112,14 @@ def codes(s,src):
 def merge_codes(rows):
  groups={}
  for r in rows: groups.setdefault(r['code'],[]).append(r)
- return [{'code':k,'status':next(iter(st)) if len(st:={r['status'] for r in v if not r.get('stale')})==1 else 'conflicting_reports' if st else 'unverified_stale','sources':v,'region':'unknown','expires_at':None,'source_count':len({r['source'] for r in v})} for k,v in sorted(groups.items())]
+ return [{'code':k,'status':next(iter(st)) if len(st:={r['status'] for r in v if not r.get('stale')})==1 else 'conflicting_reports' if st else 'unverified_stale','sources':v,'region':'unknown','expires_at':None,'source_count':len({r['source'] for r in v}), 'fresh_source_count':len({r['source'] for r in v if not r.get('stale')}), 'verified_in_game':False} for k,v in sorted(groups.items())]
 
 def run():
  cfg=load('sources.json',{}); fx=load('fx.json',{'rates':{'TRY':1}})
  try:
   r=S.get('https://api.frankfurter.dev/v1/latest?base=TRY&symbols=USD,EUR,GBP',timeout=20); r.raise_for_status(); j=r.json(); fx={'date':j['date'],'rates':{'TRY':1,**{k:1/v for k,v in j['rates'].items() if v>0}},'source':r.url}; save('fx.json',fx)
  except Exception: pass
- report={'version':'2.1','checked_at':NOW,'checks':[]}; history=load('history.json',[])
+ report={'version':'2.2','checked_at':NOW,'checks':[]}; history=load('history.json',[])
  for kind in ['prices','codes']:
   old=load(kind+'.json',{'raw_items':[]}); rows=old.get('raw_items',[]); success=False
   for src in cfg[kind]:
@@ -103,5 +142,5 @@ def run():
     if host==domain or host.endswith('.'+domain): found.append({'url':url,'domain':domain,'status':'review_required'})
   except Exception: continue
  if found: candidates={'items':list({r['url']:r for r in candidates['items']+found}.values()),'checked_at':NOW}
- save('discovery.json',candidates); save('report.json',report)
+ report['summary']={'successful':sum(c['ok'] for c in report['checks']),'failed':sum(not c['ok'] for c in report['checks'])}; save('discovery.json',candidates); save('report.json',report)
 if __name__=='__main__': run()
