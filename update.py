@@ -3,7 +3,7 @@ import requests
 from bs4 import BeautifulSoup
 ROOT=pathlib.Path(__file__).parent
 NOW=datetime.datetime.now(datetime.timezone.utc).isoformat(); DAY=NOW[:10]
-UA='KFS-Live-Data/2.0'; S=requests.Session(); S.headers['User-Agent']=UA
+UA='KFS-Live-Data/2.1'; S=requests.Session(); S.headers['User-Agent']=UA
 
 def load(name,default):
  p=ROOT/name; return json.loads(p.read_text()) if p.exists() else default
@@ -19,7 +19,7 @@ def fetch(url):
   time.sleep(max(1,rp.crawl_delay(UA) or 1))
  r=S.get(url,timeout=25); r.raise_for_status(); return BeautifulSoup(r.text,'html.parser')
 
-TITLE=re.compile(r'Kung\s*Fu\s*Saga\s*[-–:]?\s*(\d[\d.,]*)\s*(?:Elmas|Diamonds?)',re.I)
+TITLE=re.compile(r'(?:Kung\s*Fu\s*Saga\s*[-–:]?\s*)?(\d[\d.,]*)\s*(?:Elmas|Diamonds?)',re.I)
 MONEY=re.compile(r'(?:(USD|EUR|TRY|[$€₺])\s*(\d[\d.,]*)|(\d[\d.,]*)\s*(TL|TRY|USD|EUR|[$€₺]))',re.I)
 def number(s):
  if ',' in s and '.' in s: return float(s.replace('.','').replace(',','.')) if s.rfind(',')>s.rfind('.') else float(s.replace(',','')) if s.count('.')==1 else float(s.replace('.','',s.count('.')-1))
@@ -32,11 +32,12 @@ def prices(s,src,rates):
  for el in s.find_all(['h1','h2','h3','h4','h5','a','span','div','td']):
   t=el.get_text(' ',strip=True); m=TITLE.fullmatch(t) or re.fullmatch(TITLE.pattern+r'\s*[-–]?\s*(?:Global|TR|Türkiye|Onaylı Satıcı)',t,re.I)
   if not m: continue
+  if not re.search(r'kung\s*fu\s*saga',t,re.I) and name!='UlasGame': continue
   qty=int(re.sub(r'\D','',m[1])); p=el
   for _ in range(5):
    if p is None: break
    text=p.get_text(' ',strip=True); matches=list(TITLE.finditer(text)); vals=list(MONEY.finditer(text))
-   if len(matches)>1: break
+   if len({re.sub(r'\D','',x[1]) for x in matches})>1: break
    if vals and len(text)<1000:
     reg='Global' if re.search(r'\bglobal\b',text,re.I) else 'TR' if re.search(r'yalnızca Türkiye|Türkiye için geçerli',text,re.I) else region
     stock='out_of_stock' if re.search(r'stok\s*(?:tükendi|yok)|out of stock|sold out|tükendi',text,re.I) else 'in_stock' if re.search(r'\bstokta\b|\bin stock\b',text,re.I) else 'unknown'
@@ -46,9 +47,11 @@ def prices(s,src,rates):
      try: parsed.append((number(v[2] or v[3]),cur))
      except ValueError: pass
     if not parsed: break
+    if len({v[1] for v in parsed})>1: break
     amount,cur=parsed[0]; old=None
     # Only explicit discount or crossed-out old price is accepted.
-    if len(parsed)>1 and parsed[1][1]==cur and re.search(r'%|indirim|discount',text,re.I): old=max(amount,parsed[1][0]); amount=min(amount,parsed[1][0])
+    if len(parsed)>1 and parsed[1][1]==cur and re.search(r'%|indirim|discount',text,re.I) and parsed[1][0]>amount: old=parsed[1][0]
+    elif len(set(parsed))>1: break
     rate=rates.get(cur); tl=round(amount*rate,2) if rate else None
     if amount>0 and qty>0: out[(qty,reg)]={'seller':name,'source':url,'diamonds':qty,'region':reg,'stock':stock,'price':amount,'currency':cur,'price_try':tl,'try_per_diamond':round(tl/qty,6) if tl else None,'old_price':old,'discount_pct':round(100*(old-amount)/old,2) if old else None,'observed_at':NOW}
     break
@@ -56,33 +59,35 @@ def prices(s,src,rates):
  return list(out.values())
 def codes(s,src):
  name,url,trust=src; out=[]; status=None
- for el in s.select('h2,h3,h4,h5,li'):
+ for el in s.select('h2,h3,h4,h5,p,li'):
   t=el.get_text(' ',strip=True)
+  if el.name=='p':
+   continue
   if el.name!='li':
    status='reported_expired' if re.search(r'expired|invalid',t,re.I) and re.search(r'code',t,re.I) else 'reported_active' if re.fullmatch(r'(?:(?:working|active|new|latest|kung fu saga|gift|redeem)\s+)*codes\s*:?\s*',t,re.I) else None; continue
-  if not status: continue
+  if not status or not el.find_parent(['ul','ol']): continue
   token=el.find(['code','strong','b','del','s']); token=token.get_text(strip=True) if token else re.split(r'\s|[=:–—]',t)[0]
-  if re.fullmatch(r'[A-Za-z0-9]{4,32}',token): out.append({'code':token,'source':url,'publisher':name,'trust':trust,'status':'reported_expired' if el.select_one('del,s,strike') else status,'region':'unknown','expires_at':None,'observed_at':NOW})
+  if re.fullmatch(r'[A-Za-z0-9]{4,32}',token) and (re.fullmatch(r'[A-Za-z0-9]{4,32}(?:\s*\(New!\))?',t,re.I) or re.match(r'^[A-Za-z0-9]{4,32}\s*[=:–—]',t) or el.select_one('del,s,strike')): out.append({'code':token,'source':url,'publisher':name,'trust':trust,'status':'reported_expired' if el.select_one('del,s,strike') else status,'region':'unknown','expires_at':None,'observed_at':NOW})
  return out
 
 def merge_codes(rows):
  groups={}
  for r in rows: groups.setdefault(r['code'],[]).append(r)
- return [{'code':k,'status':next(iter(st)) if len(st:={r['status'] for r in v})==1 else 'conflicting_reports','sources':v,'region':'unknown','expires_at':None,'source_count':len({r['source'] for r in v})} for k,v in sorted(groups.items())]
+ return [{'code':k,'status':next(iter(st)) if len(st:={r['status'] for r in v if not r.get('stale')})==1 else 'conflicting_reports' if st else 'unverified_stale','sources':v,'region':'unknown','expires_at':None,'source_count':len({r['source'] for r in v})} for k,v in sorted(groups.items())]
 
 def run():
  cfg=load('sources.json',{}); fx=load('fx.json',{'rates':{'TRY':1}})
  try:
   r=S.get('https://api.frankfurter.dev/v1/latest?base=TRY&symbols=USD,EUR,GBP',timeout=20); r.raise_for_status(); j=r.json(); fx={'date':j['date'],'rates':{'TRY':1,**{k:1/v for k,v in j['rates'].items() if v>0}},'source':r.url}; save('fx.json',fx)
  except Exception: pass
- report={'checked_at':NOW,'checks':[]}; history=load('history.json',[])
+ report={'version':'2.1','checked_at':NOW,'checks':[]}; history=load('history.json',[])
  for kind in ['prices','codes']:
   old=load(kind+'.json',{'raw_items':[]}); rows=old.get('raw_items',[]); success=False
   for src in cfg[kind]:
    try:
     page=fetch(src[1]); found=prices(page,src,fx['rates']) if kind=='prices' else codes(page,src)
     if not found: raise ValueError('No records parsed')
-    keys={r['code'] for r in found} if kind=='codes' else set(); rows=[r for r in rows if r['source']!=src[1] or (kind=='codes' and r['code'] not in keys)]+found; success=True; report['checks'].append({'source':src[1],'ok':True,'count':len(found)})
+    keys={r['code'] for r in found} if kind=='codes' else set(); rows=[r for r in rows if r['source']!=src[1] or (kind=='codes' and r['code'] not in keys) or (kind=='prices' and (r['diamonds'],r['region']) not in {(f['diamonds'],f['region']) for f in found})]+found; success=True; report['checks'].append({'source':src[1],'ok':True,'count':len(found)})
    except Exception as e: report['checks'].append({'source':src[1],'ok':False,'error':str(e)[:200]})
   for r in rows: r['stale']=r['observed_at']!=NOW
   items=merge_codes(rows) if kind=='codes' else sorted(rows,key=lambda r:(r['region'],r['diamonds'],r['stale'],r['stock']!='in_stock',r['price_try'] is None,r['price_try'] or float('inf')))
