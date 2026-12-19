@@ -7,11 +7,21 @@
       "source": "https://kabasakalonline.com/tr/kung-fu-saga/elmas",
       "name": "Kabasakal",
       "kind": "prices",
-      "ok": false,
-      "reason": "access_denied",
-      "error": "403 Client Error: Forbidden for url: https://kabasakalonline.com/tr/kung-fu-saga/elmas",
-      "verified": 0,
-      "last_seen": "2026-12-19T17:21:57.677647+00:00"
+      "ok": true,
+      "verified": 9,
+      "last_seen": "2026-12-19T17:27:52.710048+00:00",
+      "primary_failure": {
+        "reason": "access_denied",
+        "error": "403 Client Error: Forbidden for url: https://kabasakalonline.com/tr/kung-fu-saga/elmas"
+      },
+      "count": 9,
+      "secondary": {
+        "name": "Kabasakal",
+        "source": "https://kabasakalonline.com/tr/kung-fu-saga/elmas",
+        "checked_at": "2026-12-19T17:27:52.710048+00:00",
+        "ok": true,
+        "count": 9
+      }
     },
     {
       "source": "https://www.inovapin.com/kung-fu-saga-elmas-c-109",
@@ -41,7 +51,14 @@
       "reason": "not_found",
       "error": "404 Client Error: Not Found for url: https://www.epinovasystems.com/arama?q=kung+fu+saga",
       "verified": 0,
-      "last_seen": null
+      "last_seen": null,
+      "secondary": {
+        "name": "Epinova",
+        "source": "https://epinovasystems.com/arama?q=kung+fu+saga",
+        "checked_at": "2026-12-19T17:27:52.710048+00:00",
+        "ok": false,
+        "reason": "not_found"
+      }
     },
     {
       "source": "https://www.bynogame.com/tr/kung-fu-saga-c-416",
@@ -51,7 +68,14 @@
       "reason": "access_denied",
       "error": "403 Client Error: Forbidden for url: https://www.bynogame.com/tr/kung-fu-saga-c-416",
       "verified": 0,
-      "last_seen": null
+      "last_seen": null,
+      "secondary": {
+        "name": "ByNoGame",
+        "source": "https://www.bynogame.com/tr/kung-fu-saga-c-416",
+        "checked_at": "2026-12-19T17:27:52.710048+00:00",
+        "ok": false,
+        "reason": "access_denied"
+      }
     },
     {
       "source": "https://www.noepin.com/kung-fu-saga-elmas-c-161",
@@ -61,17 +85,34 @@
       "reason": "network_error",
       "error": "HTTPSConnectionPool(host='www.noepin.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host='www.noepin.com', port=443): Failed to resolve 'ww",
       "verified": 0,
-      "last_seen": null
+      "last_seen": null,
+      "secondary": {
+        "name": "Noepin",
+        "source": "https://www.noepin.com/kung-fu-saga-elmas-c-161",
+        "checked_at": "2026-12-19T17:27:52.710048+00:00",
+        "ok": false,
+        "reason": "service_unavailable"
+      }
     },
     {
       "source": "https://epicbase.com.tr/epin?oyun=kung-fu-saga",
       "name": "Epicbase",
       "kind": "prices",
-      "ok": false,
-      "reason": "network_error",
-      "error": "HTTPSConnectionPool(host='epicbase.com.tr', port=443): Max retries exceeded with url: /robots.txt (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='epicbase.com.tr', port=443): Read timed out. (r",
+      "ok": true,
       "verified": 0,
-      "last_seen": "2026-12-19T17:21:57.677647+00:00"
+      "last_seen": "2026-12-19T17:27:52.710048+00:00",
+      "primary_failure": {
+        "reason": "network_error",
+        "error": "HTTPSConnectionPool(host='epicbase.com.tr', port=443): Max retries exceeded with url: /robots.txt (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='epicbase.com.tr', port=443): Read timed out. (r"
+      },
+      "count": 9,
+      "secondary": {
+        "name": "Epicbase",
+        "source": "https://epicbase.com.tr/epin?oyun=kung-fu-saga",
+        "checked_at": "2026-12-19T17:27:52.710048+00:00",
+        "ok": true,
+        "count": 9
+      }
     },
     {
       "source": "https://ulasgame.com.tr/kung-fu-saga-satin-al",
@@ -147,14 +188,15 @@
     }
   ],
   "prices": {
-    "fresh": 37,
-    "verified": 9,
-    "stale": 18
+    "fresh": 55,
+    "verified": 18,
+    "stale": 0
   },
   "discovery": "enabled",
   "summary": {
-    "successful": 9,
-    "failed": 6
+    "successful": 11,
+    "failed": 4
   },
-  "status": "partial"
+  "status": "partial",
+  "secondary_checked_at": "2026-12-19T17:27:52.710048+00:00"
 }
