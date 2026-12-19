@@ -260,6 +260,11 @@ def run():
     item['published_at']=prior.get('published_at')
     item['newly_discovered']=bool(previous) and item['code'] not in previous
     item['publication_age']='unknown'
+    active_sources={r['source'] for r in item['sources'] if not r.get('stale') and r['status']=='reported_active'}
+    expired_sources={r['source'] for r in item['sources'] if not r.get('stale') and r['status']=='reported_expired'}
+    item['cross_checked']=len(active_sources)>=2 and not expired_sources
+    item['active_source_count']=len(active_sources)
+    item['expired_source_count']=len(expired_sources)
     if item['code'] in {'11Nov','12Dec','7grmcbiii3nr','minuw6j4mlma'}:
      item['verified_in_game']=True
      item['verified_at']='2026-12-19'
