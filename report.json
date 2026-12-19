@@ -64,18 +64,22 @@
       "source": "https://www.bynogame.com/tr/kung-fu-saga-c-416",
       "name": "ByNoGame",
       "kind": "prices",
-      "ok": false,
-      "reason": "access_denied",
-      "error": "403 Client Error: Forbidden for url: https://www.bynogame.com/tr/kung-fu-saga-c-416",
+      "ok": true,
       "verified": 0,
-      "last_seen": null,
+      "last_seen": "2026-12-19T17:31:54.541445+00:00",
       "secondary": {
         "name": "ByNoGame",
         "source": "https://www.bynogame.com/tr/kung-fu-saga-c-416",
         "checked_at": "2026-12-19T17:27:52.710048+00:00",
         "ok": false,
         "reason": "access_denied"
-      }
+      },
+      "primary_failure": {
+        "reason": "access_denied",
+        "error": "403 Client Error: Forbidden for url: https://www.bynogame.com/tr/kung-fu-saga-c-416"
+      },
+      "origin": "browser",
+      "count": 6
     },
     {
       "source": "https://www.noepin.com/kung-fu-saga-elmas-c-161",
@@ -188,14 +192,14 @@
     }
   ],
   "prices": {
-    "fresh": 55,
+    "fresh": 61,
     "verified": 18,
     "stale": 0
   },
   "discovery": "enabled",
   "summary": {
-    "successful": 11,
-    "failed": 4
+    "successful": 12,
+    "failed": 3
   },
   "status": "partial",
   "secondary_checked_at": "2026-12-19T17:27:52.710048+00:00"
