@@ -130,7 +130,11 @@ def run():
    except Exception as e: report['checks'].append({'source':src[1],'ok':False,'error':str(e)[:200]})
   for r in rows: r['stale']=r['observed_at']!=NOW
   items=merge_codes(rows) if kind=='codes' else sorted(rows,key=lambda r:(r['region'],r['diamonds'],r['stale'],r['stock']!='in_stock',r['price_try'] is None,r['price_try'] or float('inf')))
-  save(kind+'.json',{'checked_at':NOW,'last_success_at':NOW if success else old.get('last_success_at'),'raw_items':rows,'items':items,'fx_date':fx.get('date') if kind=='prices' else None})
+  payload={'checked_at':NOW,'last_success_at':NOW if success else old.get('last_success_at'),'raw_items':rows,'items':items,'fx_date':fx.get('date') if kind=='prices' else None}
+  if kind=='prices':
+   payload['verified_in_stock_items']=[r for r in items if not r['stale'] and r['stock']=='in_stock' and r['price_try'] is not None]
+   payload['unverified_items']=[r for r in items if r['stale'] or r['stock']!='in_stock' or r['price_try'] is None]
+  save(kind+'.json',payload)
   if kind=='prices': history=[r for r in history if r['day']!=DAY]+[{'day':DAY,**r} for r in rows if not r['stale']]; save('history.json',history[-20000:])
  # Discovery via public search feed; candidates never auto-enabled.
  candidates=load('discovery.json',{'items':[]}); found=[]
