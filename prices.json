@@ -1941,9 +1941,12 @@
       "secondary": {
         "name": "Epinova",
         "source": "https://epinovasystems.com/arama?q=kung+fu+saga",
-        "checked_at": "2026-12-19T17:27:52.710048+00:00",
+        "checked_at": "2026-12-19T17:33:51.248224+00:00",
+        "catalog": "https://www.epinovasystems.com/sitemaps/kategoriler/sitemap.xml",
+        "categories": 1,
+        "candidates": [],
         "ok": false,
-        "reason": "not_found"
+        "reason": "not_listed_in_category_map"
       }
     },
     {
@@ -1979,9 +1982,11 @@
       "secondary": {
         "name": "Noepin",
         "source": "https://www.noepin.com/kung-fu-saga-elmas-c-161",
-        "checked_at": "2026-12-19T17:27:52.710048+00:00",
+        "checked_at": "2026-12-19T17:33:51.248224+00:00",
         "ok": false,
-        "reason": "service_unavailable"
+        "reason": "service_unavailable",
+        "http_status": 503,
+        "stage": "robots"
       }
     },
     {
@@ -2988,5 +2993,5 @@
       "stale": false
     }
   ],
-  "secondary_checked_at": "2026-12-19T17:27:52.710048+00:00"
+  "secondary_checked_at": "2026-12-19T17:33:51.248224+00:00"
 }
