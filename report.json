@@ -1,90 +1,132 @@
 {
-  "version": "2.2",
-  "checked_at": "2026-12-19T17:11:11.839487+00:00",
+  "version": "2.3",
+  "checked_at": "2026-12-19T17:18:12.780989+00:00",
   "checks": [
     {
       "source": "https://kabasakalonline.com/tr/kung-fu-saga/elmas",
-      "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://kabasakalonline.com/tr/kung-fu-saga/elmas"
+      "name": "Kabasakal",
+      "kind": "prices",
+      "ok": true,
+      "count": 9,
+      "pending_diamonds": []
     },
     {
-      "source": "https://www.inovapin.com/kung-fu-saga-2160-elmas-p-634",
-      "ok": false,
-      "error": "No records parsed"
+      "source": "https://www.inovapin.com/kung-fu-saga-elmas-c-109",
+      "name": "Inovapin",
+      "kind": "prices",
+      "ok": true,
+      "count": 1,
+      "pending_diamonds": [
+        330,
+        740,
+        1400,
+        2160,
+        3580,
+        7080,
+        15380,
+        38980
+      ]
     },
     {
       "source": "https://www.epngame.com/oyun/kung-fu-saga/kung-fu-saga-elmas",
+      "name": "EPN Game",
+      "kind": "prices",
       "ok": true,
-      "count": 9
+      "count": 9,
+      "pending_diamonds": []
     },
     {
       "source": "https://epinovasystems.com/arama?q=kung+fu+saga",
+      "name": "Epinova",
+      "kind": "prices",
       "ok": false,
       "error": "404 Client Error: Not Found for url: https://www.epinovasystems.com/arama?q=kung+fu+saga"
     },
     {
       "source": "https://www.bynogame.com/tr/kung-fu-saga-c-416",
+      "name": "ByNoGame",
+      "kind": "prices",
       "ok": false,
       "error": "403 Client Error: Forbidden for url: https://www.bynogame.com/tr/kung-fu-saga-c-416"
     },
     {
       "source": "https://www.noepin.com/kung-fu-saga-elmas-c-161",
+      "name": "Noepin",
+      "kind": "prices",
       "ok": false,
-      "error": "HTTPSConnectionPool(host='www.noepin.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host='www.noepin.com', port=443): Failed to resolve 'ww"
+      "error": "503 Server Error: Service Unavailable for url: https://www.noepin.com/robots.txt"
     },
     {
       "source": "https://epicbase.com.tr/epin?oyun=kung-fu-saga",
-      "ok": true,
-      "count": 9
+      "name": "Epicbase",
+      "kind": "prices",
+      "ok": false,
+      "error": "503 Server Error: Service Unavailable for url: https://epicbase.com.tr/robots.txt"
     },
     {
       "source": "https://ulasgame.com.tr/kung-fu-saga-satin-al",
+      "name": "UlasGame",
+      "kind": "prices",
       "ok": true,
-      "count": 9
+      "count": 9,
+      "pending_diamonds": []
     },
     {
       "source": "https://www.epindigital.com/kung-fu-saga-elmas-c-172",
+      "name": "Epindigital",
+      "kind": "prices",
       "ok": true,
-      "count": 8
+      "count": 8,
+      "pending_diamonds": []
     },
     {
       "source": "https://www.zeyrekstore.com/tr/kung-fu-saga-elmas",
+      "name": "Zeyrek Store",
+      "kind": "prices",
       "ok": true,
-      "count": 1
+      "count": 1,
+      "pending_diamonds": []
     },
     {
       "source": "https://www.mas4games.com/kung-fu-saga",
+      "name": "Mas4games",
+      "kind": "prices",
       "ok": true,
-      "count": 9
-    },
-    {
-      "source": "https://epinovasystems.com/kung-fu-saga-330-elmas-2",
-      "ok": false,
-      "error": "404 Client Error: Not Found for url: https://www.epinovasystems.com/kung-fu-saga-330-elmas-2"
-    },
-    {
-      "source": "https://www.bynogame.com/en/x/x-p-1268",
-      "ok": false,
-      "error": "403 Client Error: Forbidden for url: https://www.bynogame.com/en/x/x-p-1268"
+      "count": 9,
+      "pending_diamonds": []
     },
     {
       "source": "https://www.mrguider.org/codes/kung-fu-saga-codes/",
+      "name": "MrGuider",
+      "kind": "codes",
       "ok": false,
       "error": "403 Client Error: Forbidden for url: https://www.mrguider.org/robots.txt"
     },
     {
       "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "name": "GamePretty",
+      "kind": "codes",
       "ok": true,
-      "count": 83
+      "count": 83,
+      "pending_diamonds": []
     },
     {
       "source": "https://www.gamezebo.com/walkthroughs/kung-fu-saga-codes/",
-      "ok": true,
-      "count": 31
+      "name": "Gamezebo",
+      "kind": "codes",
+      "ok": false,
+      "error": "403 Client Error: Forbidden for url: https://www.gamezebo.com/robots.txt"
     }
   ],
+  "prices": {
+    "fresh": 46,
+    "verified": 20,
+    "stale": 9
+  },
   "summary": {
     "successful": 8,
-    "failed": 8
-  }
+    "failed": 6
+  },
+  "environment": "local",
+  "discovery": "skipped"
 }

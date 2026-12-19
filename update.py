@@ -1,9 +1,16 @@
 import json,re,datetime,pathlib,time,urllib.robotparser,urllib.parse
+import os
 import requests
+from urllib3.util.retry import Retry
 from bs4 import BeautifulSoup
 ROOT=pathlib.Path(__file__).parent
 NOW=datetime.datetime.now(datetime.timezone.utc).isoformat(); DAY=NOW[:10]
-UA='KFS-Live-Data/2.2'; S=requests.Session(); S.headers['User-Agent']=UA
+UA='KFS-Live-Data/2.3'; S=requests.Session(); S.headers['User-Agent']=UA
+
+# Retry temporary failures only. Respect access denials and crawl rules.
+S.mount('https://', requests.adapters.HTTPAdapter(max_retries=Retry(
+ total=2, backoff_factor=1, status_forcelist=(502,503,504),
+ allowed_methods={'GET'},raise_on_status=False)))
 
 def load(name,default):
  p=ROOT/name; return json.loads(p.read_text()) if p.exists() else default
@@ -27,11 +34,47 @@ def number(s):
  if sep in s:
   a,b=s.rsplit(sep,1); return float(a.replace(sep,'')+'.'+b) if len(b)<=2 else float(s.replace(sep,''))
  return float(s)
+def stock_status(t):
+ if re.search(r'stok(?:ta|lar[ıi]|u)?\s*[:\-]?\s*(?:tükendi|yok|kalmadı|bulunmuyor|mevcut değil|değil|0\b)|out of stock|sold out|tükendi|tedarik aşamasında|not in stock',t,re.I):
+  return 'out_of_stock'
+ if re.search(r'\bstokta\b(?!\s*(?:görünenler|olunca|var mı))|\bin stock\b',t,re.I):
+  return 'in_stock'
+ return 'unknown'
+
+def products(obj):
+ if isinstance(obj,list):
+  for child in obj: yield from products(child)
+ elif isinstance(obj,dict):
+  if obj.get('@type')=='Product': yield obj
+  for child in obj.values(): yield from products(child)
+
 def prices(s,src,rates):
- # Keep the established EPN parser; other sources use bounded product blocks.
- if src[0] != 'EPN Game':
-  return card_prices(s,src,rates)
- return legacy_prices(s,src,rates)
+ rows=legacy_prices(s,src,rates) if src[0]=='EPN Game' else card_prices(s,src,rates)
+ for script in s.select('script[type="application/ld+json"]'):
+  try: data=json.loads(script.string or '')
+  except ValueError: continue
+  for p in products(data):
+   title=str(p.get('name',''))
+   m=TITLE.search(title)
+   if not m or not re.search(r'kung\s*fu\s*saga',title,re.I): continue
+   qty=int(re.sub(r'\D','',m[1]))
+   offer=p.get('offers')
+   if not isinstance(offer,dict) or offer.get('@type')!='Offer': continue
+   try: amount=round(float(offer['price']),2)
+   except (KeyError,ValueError,TypeError): continue
+   state=str(offer.get('availability')).split('/')[-1]
+   for row in rows:
+    if (qty,amount,offer.get('priceCurrency'))!=(row['diamonds'],row['price'],row['currency']): continue
+    if state in ('OutOfStock','SoldOut','Discontinued','PreOrder','BackOrder'): row['stock']='out_of_stock'
+    elif state=='InStock' and row['stock']=='unknown': row['stock']='in_stock'
+ return rows
+
+def split_prices(items):
+ verified,other=[],[]
+ for r in items:
+  ok=not r['stale'] and r['stock']=='in_stock' and (r['price_try'] or 0)>0
+  (verified if ok else other).append(r)
+ return verified,other
 
 def card_prices(s,src,rates):
  name,url,region=src; out={}
@@ -54,15 +97,18 @@ def card_prices(s,src,rates):
    amount,cur=vals[0]; old=None
    if len(set(vals))>1:
     if name=='Epindigital' and len(vals)==2 and vals[1][1]==cur and vals[1][0]>amount: old=vals[1][0]
-    elif name=='Inovapin' and len(vals)>=2 and vals[1][1]==cur and vals[1][0]>amount and re.search(r'%|indirim',t,re.I): old=vals[1][0]
+    elif name in ('Inovapin','Noepin') and len(vals)==2 and vals[1][1]==cur and vals[1][0]>amount: old=vals[1][0]
     else: break
-   stock='out_of_stock' if re.search(r'stok\s*(?:tükendi|yok)|out of stock|sold out',t,re.I) else 'in_stock' if re.search(r'\bstokta\b|\bin stock\b',t,re.I) else 'unknown'
+   stock=stock_status(t)
    # A purchase button is not proof of stock.
    rate=rates.get(cur); tl=round(amount*rate,2) if rate else None
    if amount>0:
     row={'seller':name,'source':url,'diamonds':qty,'region':region,'stock':stock,'price':amount,'currency':cur,'price_try':tl,'try_per_diamond':round(tl/qty,6) if tl else None,'old_price':old,'discount_pct':round(100*(old-amount)/old,2) if old else None,'observed_at':NOW}
-    score=(stock!='unknown',old is not None)
-    if qty not in out or score>out[qty][0]: out[qty]=(score,row)
+    score=(stock=='out_of_stock',stock!='unknown',old is not None)
+    if re.search(r'\bGlobal\b',text,re.I): row['region']='Global'
+    elif re.search(r'\bTR\b|yalnızca Türkiye',text,re.I): row['region']='TR'
+    key=(qty,row['region'])
+    if key not in out or score>out[key][0]: out[key]=(score,row)
    # Continue to the product card to capture stock, but not another product.
  return [v[1] for v in out.values()]
 
@@ -79,7 +125,7 @@ def legacy_prices(s,src,rates):
    if len({re.sub(r'\D','',x[1]) for x in matches})>1: break
    if vals and len(text)<1000:
     reg='Global' if re.search(r'\bglobal\b',text,re.I) else 'TR' if re.search(r'yalnızca Türkiye|Türkiye için geçerli',text,re.I) else region
-    stock='out_of_stock' if re.search(r'stok\s*(?:tükendi|yok)|out of stock|sold out|tükendi',text,re.I) else 'in_stock' if re.search(r'\bstokta\b|\bin stock\b',text,re.I) else 'unknown'
+    stock=stock_status(text)
     parsed=[]
     for v in vals:
      cur=(v[1] or v[4]).upper(); cur={'TL':'TRY','₺':'TRY','$':'USD','€':'EUR'}.get(cur,cur)
@@ -119,23 +165,33 @@ def run():
  try:
   r=S.get('https://api.frankfurter.dev/v1/latest?base=TRY&symbols=USD,EUR,GBP',timeout=20); r.raise_for_status(); j=r.json(); fx={'date':j['date'],'rates':{'TRY':1,**{k:1/v for k,v in j['rates'].items() if v>0}},'source':r.url}; save('fx.json',fx)
  except Exception: pass
- report={'version':'2.2','checked_at':NOW,'checks':[]}; history=load('history.json',[])
+ report={'environment':'github-actions' if os.getenv('GITHUB_ACTIONS') else 'local','version':'2.3','checked_at':NOW,'checks':[]}; history=load('history.json',[])
  for kind in ['prices','codes']:
   old=load(kind+'.json',{'raw_items':[]}); rows=old.get('raw_items',[]); success=False
+  if kind=='prices': rows=[r for r in rows if r['source'] in {src[1] for src in cfg[kind]}]
   for src in cfg[kind]:
    try:
     page=fetch(src[1]); found=prices(page,src,fx['rates']) if kind=='prices' else codes(page,src)
-    if not found: raise ValueError('No records parsed')
-    keys={r['code'] for r in found} if kind=='codes' else set(); rows=[r for r in rows if r['source']!=src[1] or (kind=='codes' and r['code'] not in keys) or (kind=='prices' and (r['diamonds'],r['region']) not in {(f['diamonds'],f['region']) for f in found})]+found; success=True; report['checks'].append({'source':src[1],'ok':True,'count':len(found)})
-   except Exception as e: report['checks'].append({'source':src[1],'ok':False,'error':str(e)[:200]})
+    pending=[]
+    if src[0]=='Inovapin':
+     pending=[int(n) for n in re.findall(r'Kung\s*Fu\s*Saga\s+(\d+)\s+Elmas[^₺]{0,35}?\b0[.,]00\s+TL\s+Tedarik Aşamasında',page.get_text(' ',strip=True),re.I)]
+    if not found and not pending: raise ValueError('No records parsed')
+    keys={r['code'] for r in found} if kind=='codes' else set(); rows=[r for r in rows if r['source']!=src[1] or (kind=='codes' and r['code'] not in keys) or (kind=='prices' and (r['diamonds'],r['region']) not in {(f['diamonds'],f['region']) for f in found})]+found; success=True; report['checks'].append({'source':src[1],'name':src[0],'kind':kind,'ok':True,'count':len(found), 'pending_diamonds':pending})
+   except Exception as e: report['checks'].append({'source':src[1],'name':src[0],'kind':kind,'ok':False,'error':str(e)[:200]})
   for r in rows: r['stale']=r['observed_at']!=NOW
   items=merge_codes(rows) if kind=='codes' else sorted(rows,key=lambda r:(r['region'],r['diamonds'],r['stale'],r['stock']!='in_stock',r['price_try'] is None,r['price_try'] or float('inf')))
   payload={'checked_at':NOW,'last_success_at':NOW if success else old.get('last_success_at'),'raw_items':rows,'items':items,'fx_date':fx.get('date') if kind=='prices' else None}
   if kind=='prices':
-   payload['verified_in_stock_items']=[r for r in items if not r['stale'] and r['stock']=='in_stock' and r['price_try'] is not None]
-   payload['unverified_items']=[r for r in items if r['stale'] or r['stock']!='in_stock' or r['price_try'] is None]
+   verified,other=split_prices(items)
+   payload.update(items=verified,verified_in_stock_items=verified,unverified_items=other)
+   report['prices']={'fresh':sum(not r['stale'] for r in items),'verified':len(verified),'stale':sum(r['stale'] for r in items)}
   save(kind+'.json',payload)
-  if kind=='prices': history=[r for r in history if r['day']!=DAY]+[{'day':DAY,**r} for r in rows if not r['stale']]; save('history.json',history[-20000:])
+  if kind=='prices':
+   fresh=[{'day':DAY,**r} for r in rows if not r['stale']]
+   def identity(r): return tuple(r.get(k) for k in ('day','source','diamonds','region'))
+   keys={identity(r) for r in fresh}
+   history=[r for r in history if identity(r) not in keys]+fresh
+   save('history.json',history[-20000:])
  # Discovery via public search feed; candidates never auto-enabled.
  candidates=load('discovery.json',{'items':[]}); found=[]
  for domain in cfg['discovery_domains']:
@@ -148,3 +204,4 @@ def run():
  if found: candidates={'items':list({r['url']:r for r in candidates['items']+found}.values()),'checked_at':NOW}
  report['summary']={'successful':sum(c['ok'] for c in report['checks']),'failed':sum(not c['ok'] for c in report['checks'])}; save('discovery.json',candidates); save('report.json',report)
 if __name__=='__main__': run()
+

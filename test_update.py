@@ -20,4 +20,31 @@ class Test(unittest.TestCase):
   s=BeautifulSoup('<div>KungFu Saga 66 Elmas 40,65 ₺ Hemen Al</div>','html.parser'); self.assertEqual(prices(s,['Zeyrek Store','x','unknown'],{'TRY':1})[0]['price'],40.65)
  def test_mas(self):
   s=BeautifulSoup('<h1>Kung Fu Saga</h1><button>66 Elmas 42,26 TL</button><button>330 Elmas 269,22 TL</button>','html.parser'); self.assertEqual(len(prices(s,['Mas4games','x','unknown'],{'TRY':1})),2)
+
+
+class OfferTests(unittest.TestCase):
+ def parse(self,html,name='Inovapin'):
+  return prices(BeautifulSoup(html,'html.parser'),[name,'x','unknown'],{'TRY':1})
+ def test_supply(self):
+  self.assertEqual(self.parse('<div>Kung Fu Saga 2160 Elmas 0,00 TL Tedarik Aşamasında</div>'),[])
+ def test_inova(self):
+  html='<div>Kung Fu Saga 66 Elmas 42.22 TL 49.99 TL Sepete Ekle</div>'
+  row=self.parse(html)[0]
+  self.assertEqual((row['price'],row['old_price'],row['stock']),(42.22,49.99,'unknown'))
+ def test_negatives(self):
+  for label in ['Stokta yok','Stokta değil','Stok tükendi','Not in stock','Tedarik Aşamasında']:
+   self.assertEqual(self.parse('<div>Kung Fu Saga 330 Elmas 50 TL '+label+'</div>')[0]['stock'],'out_of_stock')
+ def test_product_match(self):
+  html='<div>Kung Fu Saga 66 Elmas 42 TL</div><script type="application/ld+json">{"@type":"Product","name":"Kung Fu Saga 66 Elmas","offers":{"@type":"Offer","price":42,"priceCurrency":"TRY","availability":"https://schema.org/InStock"}}</script>'
+  self.assertEqual(self.parse(html)[0]['stock'],'in_stock')
+  self.assertEqual(self.parse(html.replace('42 TL','43 TL'))[0]['stock'],'unknown')
+  self.assertEqual(self.parse(html.replace('42 TL','42 TL Stokta yok'))[0]['stock'],'out_of_stock')
+ def test_ranking(self):
+  from update import split_prices
+  row=dict(stale=False,price_try=10,stock='in_stock')
+  other=[dict(row,stale=True),dict(row,price_try=None),dict(row,stock='unknown'),dict(row,stock='out_of_stock')]
+  self.assertEqual(split_prices([row]+other),([row],other))
+ def test_regions(self):
+  rows=self.parse('<div>Kung Fu Saga 66 Elmas TR 45 TL</div><div>Kung Fu Saga 66 Elmas Global 55 TL</div>')
+  self.assertEqual({r['region'] for r in rows},{'TR','Global'})
 if __name__=='__main__': unittest.main()
