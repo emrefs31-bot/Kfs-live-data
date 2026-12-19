@@ -1,5 +1,13 @@
 name: KFS Daily Data V2
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'update.py'
+      - 'test_update.py'
+      - 'sources.json'
+      - 'requirements.txt'
+      - '.github/workflows/update.yml'
   schedule:
     - cron: '17 6 * * *'
   workflow_dispatch:
