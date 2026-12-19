@@ -226,11 +226,20 @@ def run():
   r=S.get('https://api.frankfurter.dev/v1/latest?base=TRY&symbols=USD,EUR,GBP',timeout=20); r.raise_for_status(); j=r.json(); fx={'date':j['date'],'rates':{'TRY':1,**{k:1/v for k,v in j['rates'].items() if v>0}},'source':r.url}; save('fx.json',fx)
  except Exception: pass
  report={'environment':'github-actions' if os.getenv('GITHUB_ACTIONS') else 'local','version':'2.5','checked_at':NOW,'checks':[]}; history=load('history.json',[])
+ previous_report=load('report.json',{})
  for kind in (['prices','codes'] if track_prices else ['codes']):
   old=load(kind+'.json',{'raw_items':[]}); rows=old.get('raw_items',[]); success=False; reviewed_keys=set()
   if kind=='prices': rows=[r for r in rows if r['source'] in {src[1] for src in cfg[kind]}]
   for src in cfg[kind]:
+   last_attempt=None; deferred=False
+   if src[0]=='MrGuider':
+    prior_check=next((c for c in previous_report.get('checks',[]) if c.get('source')==src[1]),{})
+    last_attempt=prior_check.get('direct_attempt_at') or (previous_report.get('checked_at') if prior_check else None)
+    try: deferred=0<=(datetime.datetime.fromisoformat(NOW)-datetime.datetime.fromisoformat(last_attempt)).total_seconds()<86400
+    except (TypeError,ValueError): pass
    try:
+    if deferred: raise RuntimeError('Daily direct request cooldown')
+    if src[0]=='MrGuider': last_attempt=NOW
     page=fetch(src[1]); found=prices(page,src,fx['rates']) if kind=='prices' else codes(page,src)
     pending=[]
     if src[0]=='Inovapin':
@@ -239,6 +248,7 @@ def run():
     keys={r['code'] for r in found} if kind=='codes' else set(); rows=[r for r in rows if r['source']!=src[1] or (kind=='codes' and r['code'] not in keys) or (kind=='prices' and (r['diamonds'],r['region']) not in {(f['diamonds'],f['region']) for f in found})]+found; success=True; report['checks'].append({'source':src[1],'name':src[0],'kind':kind,'ok':True,'count':len(found), 'pending_diamonds':pending})
    except Exception as e:
     check={'source':src[1],'name':src[0],'kind':kind,'ok':False,'reason':failure_reason(e),'error':str(e)[:200]}
+    if deferred: check['reason']='daily_cooldown'
     report['checks'].append(check)
     if kind=='codes':
      reviewed=reviewed_codes(cfg,src)
@@ -248,6 +258,7 @@ def run():
       reviewed_keys.update((r['source'],r['code']) for r in reviewed)
       check['web_review']={'method':'public_web_search','checked_at':reviewed[0]['observed_at'],'count':len(reviewed)}
       success=True
+   if src[0]=='MrGuider': report['checks'][-1]['direct_attempt_at']=last_attempt
   for r in rows: r['stale']=(r['source'],r.get('code')) not in reviewed_keys if r.get('method')=='public_web_search' else r['observed_at']!=NOW
   items=merge_codes(rows) if kind=='codes' else sorted(rows,key=lambda r:(r['region'],r['diamonds'],r['stale'],r['stock']!='in_stock',r['price_try'] is None,r['price_try'] or float('inf')))
   payload={'checked_at':NOW,'last_success_at':NOW if success else old.get('last_success_at'),'raw_items':rows,'items':items,'fx_date':fx.get('date') if kind=='prices' else None}
