@@ -1,7 +1,7 @@
 {
   "environment": "github-actions",
   "version": "2.4",
-  "checked_at": "2026-12-19T20:55:17.351330+00:00",
+  "checked_at": "2026-12-19T20:56:50.685478+00:00",
   "checks": [
     {
       "source": "https://www.mrguider.org/codes/kung-fu-saga-codes/",
@@ -34,12 +34,20 @@
       "ok": true,
       "count": 135,
       "pending_diamonds": []
+    },
+    {
+      "source": "https://tryhardguides.com/avatars-saga-codes/",
+      "name": "Try Hard Guides",
+      "kind": "codes",
+      "ok": false,
+      "reason": "access_denied",
+      "error": "403 Client Error: Forbidden for url: https://tryhardguides.com/avatars-saga-codes/"
     }
   ],
   "discovery": "enabled",
   "summary": {
     "successful": 3,
-    "failed": 1
+    "failed": 2
   },
   "status": "partial"
 }
