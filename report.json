@@ -1,16 +1,16 @@
 {
-  "environment": "local",
+  "environment": "github-actions",
   "version": "2.4",
-  "checked_at": "2026-12-19T17:21:57.677647+00:00",
+  "checked_at": "2026-12-19T17:25:05.378575+00:00",
   "checks": [
     {
       "source": "https://kabasakalonline.com/tr/kung-fu-saga/elmas",
       "name": "Kabasakal",
       "kind": "prices",
-      "ok": true,
-      "count": 9,
-      "pending_diamonds": [],
-      "verified": 9,
+      "ok": false,
+      "reason": "access_denied",
+      "error": "403 Client Error: Forbidden for url: https://kabasakalonline.com/tr/kung-fu-saga/elmas",
+      "verified": 0,
       "last_seen": "2026-12-19T17:21:57.677647+00:00"
     },
     {
@@ -19,18 +19,9 @@
       "kind": "prices",
       "ok": true,
       "count": 1,
-      "pending_diamonds": [
-        330,
-        740,
-        1400,
-        2160,
-        3580,
-        7080,
-        15380,
-        38980
-      ],
-      "verified": 1,
-      "last_seen": "2026-12-19T17:21:57.677647+00:00"
+      "pending_diamonds": [],
+      "verified": 0,
+      "last_seen": "2026-12-19T17:25:05.378575+00:00"
     },
     {
       "source": "https://www.epngame.com/oyun/kung-fu-saga/kung-fu-saga-elmas",
@@ -40,7 +31,7 @@
       "count": 9,
       "pending_diamonds": [],
       "verified": 0,
-      "last_seen": "2026-12-19T17:21:57.677647+00:00"
+      "last_seen": "2026-12-19T17:25:05.378575+00:00"
     },
     {
       "source": "https://epinovasystems.com/arama?q=kung+fu+saga",
@@ -67,8 +58,8 @@
       "name": "Noepin",
       "kind": "prices",
       "ok": false,
-      "reason": "service_unavailable",
-      "error": "503 Server Error: Service Unavailable for url: https://www.noepin.com/robots.txt",
+      "reason": "network_error",
+      "error": "HTTPSConnectionPool(host='www.noepin.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host='www.noepin.com', port=443): Failed to resolve 'ww",
       "verified": 0,
       "last_seen": null
     },
@@ -76,9 +67,9 @@
       "source": "https://epicbase.com.tr/epin?oyun=kung-fu-saga",
       "name": "Epicbase",
       "kind": "prices",
-      "ok": true,
-      "count": 9,
-      "pending_diamonds": [],
+      "ok": false,
+      "reason": "network_error",
+      "error": "HTTPSConnectionPool(host='epicbase.com.tr', port=443): Max retries exceeded with url: /robots.txt (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='epicbase.com.tr', port=443): Read timed out. (r",
       "verified": 0,
       "last_seen": "2026-12-19T17:21:57.677647+00:00"
     },
@@ -90,7 +81,7 @@
       "count": 9,
       "pending_diamonds": [],
       "verified": 0,
-      "last_seen": "2026-12-19T17:21:57.677647+00:00"
+      "last_seen": "2026-12-19T17:25:05.378575+00:00"
     },
     {
       "source": "https://www.epindigital.com/kung-fu-saga-elmas-c-172",
@@ -99,8 +90,8 @@
       "ok": true,
       "count": 8,
       "pending_diamonds": [],
-      "verified": 1,
-      "last_seen": "2026-12-19T17:21:57.677647+00:00"
+      "verified": 0,
+      "last_seen": "2026-12-19T17:25:05.378575+00:00"
     },
     {
       "source": "https://www.zeyrekstore.com/tr/kung-fu-saga-elmas",
@@ -110,7 +101,7 @@
       "count": 1,
       "pending_diamonds": [],
       "verified": 0,
-      "last_seen": "2026-12-19T17:21:57.677647+00:00"
+      "last_seen": "2026-12-19T17:25:05.378575+00:00"
     },
     {
       "source": "https://www.mas4games.com/kung-fu-saga",
@@ -120,7 +111,7 @@
       "count": 9,
       "pending_diamonds": [],
       "verified": 9,
-      "last_seen": "2026-12-19T17:21:57.677647+00:00"
+      "last_seen": "2026-12-19T17:25:05.378575+00:00"
     },
     {
       "source": "https://www.mrguider.org/codes/kung-fu-saga-codes/",
@@ -142,9 +133,9 @@
       "source": "https://www.gamezebo.com/walkthroughs/kung-fu-saga-codes/",
       "name": "Gamezebo",
       "kind": "codes",
-      "ok": false,
-      "reason": "access_denied",
-      "error": "403 Client Error: Forbidden for url: https://www.gamezebo.com/robots.txt"
+      "ok": true,
+      "count": 31,
+      "pending_diamonds": []
     },
     {
       "source": "https://ucngame.com/codes/avatars-saga-codes/",
@@ -156,14 +147,14 @@
     }
   ],
   "prices": {
-    "fresh": 55,
-    "verified": 20,
-    "stale": 0
+    "fresh": 37,
+    "verified": 9,
+    "stale": 18
   },
-  "discovery": "skipped",
+  "discovery": "enabled",
   "summary": {
-    "successful": 10,
-    "failed": 5
+    "successful": 9,
+    "failed": 6
   },
   "status": "partial"
 }
