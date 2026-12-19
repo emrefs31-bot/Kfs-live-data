@@ -193,11 +193,19 @@ def merge_codes(rows):
 
 def run():
  cfg=load('sources.json',{}); fx=load('fx.json',{'rates':{'TRY':1}})
+ track_prices=cfg.get('track_prices',True)
+ if not track_prices:
+  sellers=[{'name':name,'url':url,'region':region} for name,url,region in cfg['prices']]
+  save('sellers.json',{'items':sellers})
+  save('prices.json',{'mode':'directory','items':[],'raw_items':[],'sellers':sellers})
+  save('history.json',[])
+  save('fx.json',{})
  try:
+  if not track_prices: raise RuntimeError('Price tracking disabled')
   r=S.get('https://api.frankfurter.dev/v1/latest?base=TRY&symbols=USD,EUR,GBP',timeout=20); r.raise_for_status(); j=r.json(); fx={'date':j['date'],'rates':{'TRY':1,**{k:1/v for k,v in j['rates'].items() if v>0}},'source':r.url}; save('fx.json',fx)
  except Exception: pass
  report={'environment':'github-actions' if os.getenv('GITHUB_ACTIONS') else 'local','version':'2.4','checked_at':NOW,'checks':[]}; history=load('history.json',[])
- for kind in ['prices','codes']:
+ for kind in (['prices','codes'] if track_prices else ['codes']):
   old=load(kind+'.json',{'raw_items':[]}); rows=old.get('raw_items',[]); success=False
   if kind=='prices': rows=[r for r in rows if r['source'] in {src[1] for src in cfg[kind]}]
   for src in cfg[kind]:
@@ -261,6 +269,6 @@ def run():
  save('report.json',report)
  for check in report['checks']:
   if not check['ok']: print('::warning::',check['name'],check['reason'])
- if not report['prices']['verified']: print('::warning::No verified offers')
+ if track_prices and not report['prices']['verified']: print('::warning::No verified offers')
 if __name__=='__main__': run()
 
