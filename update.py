@@ -212,6 +212,21 @@ def run():
   for r in rows: r['stale']=r['observed_at']!=NOW
   items=merge_codes(rows) if kind=='codes' else sorted(rows,key=lambda r:(r['region'],r['diamonds'],r['stale'],r['stock']!='in_stock',r['price_try'] is None,r['price_try'] or float('inf')))
   payload={'checked_at':NOW,'last_success_at':NOW if success else old.get('last_success_at'),'raw_items':rows,'items':items,'fx_date':fx.get('date') if kind=='prices' else None}
+  if kind=='codes':
+   previous={r['code']:r for r in old.get('items',[])}
+   for item in items:
+    prior=previous.get(item['code'],{})
+    observations=[r['observed_at'] for r in item['sources'] if r.get('observed_at')]
+    item['first_seen_at']=prior.get('first_seen_at') or min(observations,default=NOW)
+    item['published_at']=prior.get('published_at')
+    item['newly_discovered']=bool(previous) and item['code'] not in previous
+    item['publication_age']='unknown'
+   items.sort(key=lambda r:(not r['newly_discovered'],r['status']!='reported_active',r['code']))
+   payload['newly_discovered_items']=[r for r in items if r['newly_discovered']]
+   payload['active_items']=[r for r in items if r['status']=='reported_active']
+   payload['expired_items']=[r for r in items if r['status']=='reported_expired']
+   payload['conflicting_items']=[r for r in items if r['status']=='conflicting_reports']
+   payload['stale_items']=[r for r in items if r['status']=='unverified_stale']
   if kind=='prices':
    verified,other=split_prices(items)
    for check in report['checks']:
