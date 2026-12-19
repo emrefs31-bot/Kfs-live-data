@@ -1,6 +1,166 @@
 [
   {
     "day": "2026-12-19",
+    "seller": "Kabasakal",
+    "source": "https://kabasakalonline.com/tr/kung-fu-saga/elmas",
+    "diamonds": 66,
+    "region": "unknown",
+    "stock": "in_stock",
+    "price": 46.33,
+    "currency": "TRY",
+    "price_try": 46.33,
+    "try_per_diamond": 0.70197,
+    "old_price": null,
+    "discount_pct": null,
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
+    "stale": false
+  },
+  {
+    "day": "2026-12-19",
+    "seller": "Kabasakal",
+    "source": "https://kabasakalonline.com/tr/kung-fu-saga/elmas",
+    "diamonds": 330,
+    "region": "unknown",
+    "stock": "in_stock",
+    "price": 231.14,
+    "currency": "TRY",
+    "price_try": 231.14,
+    "try_per_diamond": 0.700424,
+    "old_price": null,
+    "discount_pct": null,
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
+    "stale": false
+  },
+  {
+    "day": "2026-12-19",
+    "seller": "Kabasakal",
+    "source": "https://kabasakalonline.com/tr/kung-fu-saga/elmas",
+    "diamonds": 740,
+    "region": "unknown",
+    "stock": "in_stock",
+    "price": 461.76,
+    "currency": "TRY",
+    "price_try": 461.76,
+    "try_per_diamond": 0.624,
+    "old_price": null,
+    "discount_pct": null,
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
+    "stale": false
+  },
+  {
+    "day": "2026-12-19",
+    "seller": "Kabasakal",
+    "source": "https://kabasakalonline.com/tr/kung-fu-saga/elmas",
+    "diamonds": 1400,
+    "region": "unknown",
+    "stock": "in_stock",
+    "price": 923.0,
+    "currency": "TRY",
+    "price_try": 923.0,
+    "try_per_diamond": 0.659286,
+    "old_price": null,
+    "discount_pct": null,
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
+    "stale": false
+  },
+  {
+    "day": "2026-12-19",
+    "seller": "Kabasakal",
+    "source": "https://kabasakalonline.com/tr/kung-fu-saga/elmas",
+    "diamonds": 2160,
+    "region": "unknown",
+    "stock": "in_stock",
+    "price": 1384.76,
+    "currency": "TRY",
+    "price_try": 1384.76,
+    "try_per_diamond": 0.641093,
+    "old_price": null,
+    "discount_pct": null,
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
+    "stale": false
+  },
+  {
+    "day": "2026-12-19",
+    "seller": "Kabasakal",
+    "source": "https://kabasakalonline.com/tr/kung-fu-saga/elmas",
+    "diamonds": 3580,
+    "region": "unknown",
+    "stock": "in_stock",
+    "price": 2307.76,
+    "currency": "TRY",
+    "price_try": 2307.76,
+    "try_per_diamond": 0.644626,
+    "old_price": null,
+    "discount_pct": null,
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
+    "stale": false
+  },
+  {
+    "day": "2026-12-19",
+    "seller": "Kabasakal",
+    "source": "https://kabasakalonline.com/tr/kung-fu-saga/elmas",
+    "diamonds": 7080,
+    "region": "unknown",
+    "stock": "in_stock",
+    "price": 4615.01,
+    "currency": "TRY",
+    "price_try": 4615.01,
+    "try_per_diamond": 0.651838,
+    "old_price": null,
+    "discount_pct": null,
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
+    "stale": false
+  },
+  {
+    "day": "2026-12-19",
+    "seller": "Kabasakal",
+    "source": "https://kabasakalonline.com/tr/kung-fu-saga/elmas",
+    "diamonds": 15380,
+    "region": "unknown",
+    "stock": "in_stock",
+    "price": 9230.02,
+    "currency": "TRY",
+    "price_try": 9230.02,
+    "try_per_diamond": 0.600131,
+    "old_price": null,
+    "discount_pct": null,
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
+    "stale": false
+  },
+  {
+    "day": "2026-12-19",
+    "seller": "Kabasakal",
+    "source": "https://kabasakalonline.com/tr/kung-fu-saga/elmas",
+    "diamonds": 38980,
+    "region": "unknown",
+    "stock": "in_stock",
+    "price": 23075.05,
+    "currency": "TRY",
+    "price_try": 23075.05,
+    "try_per_diamond": 0.591972,
+    "old_price": null,
+    "discount_pct": null,
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
+    "stale": false
+  },
+  {
+    "day": "2026-12-19",
+    "seller": "Inovapin",
+    "source": "https://www.inovapin.com/kung-fu-saga-elmas-c-109",
+    "diamonds": 66,
+    "region": "unknown",
+    "stock": "in_stock",
+    "price": 42.22,
+    "currency": "TRY",
+    "price_try": 42.22,
+    "try_per_diamond": 0.639697,
+    "old_price": 49.99,
+    "discount_pct": 15.54,
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
+    "stale": false
+  },
+  {
+    "day": "2026-12-19",
     "seller": "EPN Game",
     "source": "https://www.epngame.com/oyun/kung-fu-saga/kung-fu-saga-elmas",
     "diamonds": 66,
@@ -12,7 +172,7 @@
     "try_per_diamond": 0.470303,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -28,7 +188,7 @@
     "try_per_diamond": 0.470273,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -44,7 +204,7 @@
     "try_per_diamond": 0.419432,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -60,7 +220,7 @@
     "try_per_diamond": 0.443393,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -76,7 +236,7 @@
     "try_per_diamond": 0.431079,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -92,7 +252,7 @@
     "try_per_diamond": 0.433486,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -108,7 +268,7 @@
     "try_per_diamond": 0.438384,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -124,7 +284,7 @@
     "try_per_diamond": 0.40361,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -140,7 +300,7 @@
     "try_per_diamond": 0.398122,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -156,7 +316,7 @@
     "try_per_diamond": 0.8271,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -172,7 +332,7 @@
     "try_per_diamond": 0.752884,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -188,7 +348,7 @@
     "try_per_diamond": 0.70069,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -204,7 +364,7 @@
     "try_per_diamond": 0.697148,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -220,7 +380,7 @@
     "try_per_diamond": 0.756333,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -236,7 +396,7 @@
     "try_per_diamond": 0.742646,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -252,7 +412,7 @@
     "try_per_diamond": 0.765,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -268,7 +428,7 @@
     "try_per_diamond": 0.704886,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -284,7 +444,7 @@
     "try_per_diamond": 0.674716,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -300,7 +460,7 @@
     "try_per_diamond": 0.939993,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -316,7 +476,7 @@
     "try_per_diamond": 0.855559,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -332,7 +492,7 @@
     "try_per_diamond": 0.796292,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -348,7 +508,7 @@
     "try_per_diamond": 0.792316,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -364,7 +524,7 @@
     "try_per_diamond": 0.860576,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -380,7 +540,7 @@
     "try_per_diamond": 0.84392,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -396,7 +556,7 @@
     "try_per_diamond": 0.871061,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -412,7 +572,7 @@
     "try_per_diamond": 0.801058,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -428,7 +588,7 @@
     "try_per_diamond": 0.766878,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -437,14 +597,14 @@
     "source": "https://www.epindigital.com/kung-fu-saga-elmas-c-172",
     "diamonds": 66,
     "region": "unknown",
-    "stock": "unknown",
-    "price": 0.61,
-    "currency": "USD",
-    "price_try": 31.36,
-    "try_per_diamond": 0.475152,
-    "old_price": 0.97,
-    "discount_pct": 37.11,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "stock": "in_stock",
+    "price": 31.5,
+    "currency": "TRY",
+    "price_try": 31.5,
+    "try_per_diamond": 0.477273,
+    "old_price": 50.0,
+    "discount_pct": 37.0,
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -454,13 +614,13 @@
     "diamonds": 330,
     "region": "unknown",
     "stock": "out_of_stock",
-    "price": 3.27,
-    "currency": "USD",
-    "price_try": 168.13,
-    "try_per_diamond": 0.509485,
-    "old_price": 3.89,
-    "discount_pct": 15.94,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "price": 168.0,
+    "currency": "TRY",
+    "price_try": 168.0,
+    "try_per_diamond": 0.509091,
+    "old_price": 200.0,
+    "discount_pct": 16.0,
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -470,13 +630,13 @@
     "diamonds": 740,
     "region": "unknown",
     "stock": "out_of_stock",
-    "price": 6.74,
-    "currency": "USD",
-    "price_try": 346.55,
-    "try_per_diamond": 0.468311,
-    "old_price": 9.73,
-    "discount_pct": 30.73,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "price": 346.5,
+    "currency": "TRY",
+    "price_try": 346.5,
+    "try_per_diamond": 0.468243,
+    "old_price": 500.0,
+    "discount_pct": 30.7,
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -486,13 +646,13 @@
     "diamonds": 1400,
     "region": "unknown",
     "stock": "out_of_stock",
-    "price": 12.67,
-    "currency": "USD",
-    "price_try": 651.45,
-    "try_per_diamond": 0.465321,
-    "old_price": 15.57,
-    "discount_pct": 18.63,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "price": 651.0,
+    "currency": "TRY",
+    "price_try": 651.0,
+    "try_per_diamond": 0.465,
+    "old_price": 800.0,
+    "discount_pct": 18.62,
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -502,13 +662,13 @@
     "diamonds": 2160,
     "region": "unknown",
     "stock": "out_of_stock",
-    "price": 17.77,
-    "currency": "USD",
-    "price_try": 913.67,
-    "try_per_diamond": 0.422995,
-    "old_price": 19.46,
-    "discount_pct": 8.68,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "price": 913.5,
+    "currency": "TRY",
+    "price_try": 913.5,
+    "try_per_diamond": 0.422917,
+    "old_price": 1000.0,
+    "discount_pct": 8.65,
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -518,13 +678,13 @@
     "diamonds": 3580,
     "region": "unknown",
     "stock": "out_of_stock",
-    "price": 30.24,
-    "currency": "USD",
-    "price_try": 1554.84,
-    "try_per_diamond": 0.434313,
-    "old_price": 38.92,
+    "price": 1554.0,
+    "currency": "TRY",
+    "price_try": 1554.0,
+    "try_per_diamond": 0.434078,
+    "old_price": 2000.0,
     "discount_pct": 22.3,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -534,13 +694,13 @@
     "diamonds": 7080,
     "region": "unknown",
     "stock": "out_of_stock",
-    "price": 64.36,
-    "currency": "USD",
-    "price_try": 3309.17,
-    "try_per_diamond": 0.467397,
-    "old_price": 68.1,
-    "discount_pct": 5.49,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "price": 3307.5,
+    "currency": "TRY",
+    "price_try": 3307.5,
+    "try_per_diamond": 0.467161,
+    "old_price": 3500.0,
+    "discount_pct": 5.5,
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -550,13 +710,13 @@
     "diamonds": 15380,
     "region": "unknown",
     "stock": "out_of_stock",
-    "price": 118.09,
-    "currency": "USD",
-    "price_try": 6071.78,
-    "try_per_diamond": 0.394784,
-    "old_price": 126.48,
+    "price": 6069.0,
+    "currency": "TRY",
+    "price_try": 6069.0,
+    "try_per_diamond": 0.394603,
+    "old_price": 6500.0,
     "discount_pct": 6.63,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -572,7 +732,7 @@
     "try_per_diamond": 0.615909,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -581,14 +741,14 @@
     "source": "https://www.mas4games.com/kung-fu-saga",
     "diamonds": 66,
     "region": "unknown",
-    "stock": "unknown",
+    "stock": "in_stock",
     "price": 42.26,
     "currency": "TRY",
     "price_try": 42.26,
     "try_per_diamond": 0.640303,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -597,14 +757,14 @@
     "source": "https://www.mas4games.com/kung-fu-saga",
     "diamonds": 330,
     "region": "unknown",
-    "stock": "unknown",
+    "stock": "in_stock",
     "price": 270.8,
     "currency": "TRY",
     "price_try": 270.8,
     "try_per_diamond": 0.820606,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -613,14 +773,14 @@
     "source": "https://www.mas4games.com/kung-fu-saga",
     "diamonds": 740,
     "region": "unknown",
-    "stock": "unknown",
+    "stock": "in_stock",
     "price": 541.6,
     "currency": "TRY",
     "price_try": 541.6,
     "try_per_diamond": 0.731892,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -629,14 +789,14 @@
     "source": "https://www.mas4games.com/kung-fu-saga",
     "diamonds": 1400,
     "region": "unknown",
-    "stock": "unknown",
+    "stock": "in_stock",
     "price": 1083.19,
     "currency": "TRY",
     "price_try": 1083.19,
     "try_per_diamond": 0.773707,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -645,14 +805,14 @@
     "source": "https://www.mas4games.com/kung-fu-saga",
     "diamonds": 2160,
     "region": "unknown",
-    "stock": "unknown",
+    "stock": "in_stock",
     "price": 1624.79,
     "currency": "TRY",
     "price_try": 1624.79,
     "try_per_diamond": 0.752218,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -661,14 +821,14 @@
     "source": "https://www.mas4games.com/kung-fu-saga",
     "diamonds": 3580,
     "region": "unknown",
-    "stock": "unknown",
+    "stock": "in_stock",
     "price": 2707.99,
     "currency": "TRY",
     "price_try": 2707.99,
     "try_per_diamond": 0.756422,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -677,14 +837,14 @@
     "source": "https://www.mas4games.com/kung-fu-saga",
     "diamonds": 7080,
     "region": "unknown",
-    "stock": "unknown",
+    "stock": "in_stock",
     "price": 5415.97,
     "currency": "TRY",
     "price_try": 5415.97,
     "try_per_diamond": 0.764968,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -693,14 +853,14 @@
     "source": "https://www.mas4games.com/kung-fu-saga",
     "diamonds": 15380,
     "region": "unknown",
-    "stock": "unknown",
+    "stock": "in_stock",
     "price": 10831.95,
     "currency": "TRY",
     "price_try": 10831.95,
     "try_per_diamond": 0.704288,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   },
   {
@@ -709,14 +869,14 @@
     "source": "https://www.mas4games.com/kung-fu-saga",
     "diamonds": 38980,
     "region": "unknown",
-    "stock": "unknown",
+    "stock": "in_stock",
     "price": 27079.88,
     "currency": "TRY",
     "price_try": 27079.88,
     "try_per_diamond": 0.694712,
     "old_price": null,
     "discount_pct": null,
-    "observed_at": "2026-12-19T17:11:11.839487+00:00",
+    "observed_at": "2026-12-19T17:21:57.677647+00:00",
     "stale": false
   }
 ]

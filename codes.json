@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-19T17:18:12.780989+00:00",
-  "last_success_at": "2026-12-19T17:18:12.780989+00:00",
+  "checked_at": "2026-12-19T17:21:57.677647+00:00",
+  "last_success_at": "2026-12-19T17:21:57.677647+00:00",
   "raw_items": [
     {
       "code": "mtl7iefxh9d9",
@@ -351,7 +351,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -362,7 +362,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -373,7 +373,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -384,7 +384,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -395,7 +395,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -406,7 +406,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -417,7 +417,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -428,7 +428,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -439,7 +439,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -450,7 +450,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -461,7 +461,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -472,7 +472,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -483,7 +483,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -494,7 +494,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -505,7 +505,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -516,7 +516,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -527,7 +527,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -538,7 +538,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -549,7 +549,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -560,7 +560,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -571,7 +571,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -582,7 +582,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -593,7 +593,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -604,7 +604,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -615,7 +615,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -626,7 +626,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -637,7 +637,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -648,7 +648,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -659,7 +659,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -670,7 +670,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -681,7 +681,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -692,7 +692,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -703,7 +703,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -714,7 +714,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -725,7 +725,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -736,7 +736,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -747,7 +747,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -758,7 +758,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -769,7 +769,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -780,7 +780,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -791,7 +791,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -802,7 +802,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -813,7 +813,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -824,7 +824,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -835,7 +835,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -846,7 +846,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -857,7 +857,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -868,7 +868,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -879,7 +879,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -890,7 +890,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -901,7 +901,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -912,7 +912,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -923,7 +923,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -934,7 +934,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -945,7 +945,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -956,7 +956,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -967,7 +967,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -978,7 +978,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -989,7 +989,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1000,7 +1000,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1011,7 +1011,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1022,7 +1022,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1033,7 +1033,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1044,7 +1044,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1055,7 +1055,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1066,7 +1066,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1077,7 +1077,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1088,7 +1088,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1099,7 +1099,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1110,7 +1110,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1121,7 +1121,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1132,7 +1132,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1143,7 +1143,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1154,7 +1154,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1165,7 +1165,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1176,7 +1176,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1187,7 +1187,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1198,7 +1198,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1209,7 +1209,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1220,7 +1220,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1231,7 +1231,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1242,7 +1242,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     },
     {
@@ -1253,11 +1253,1562 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T17:18:12.780989+00:00",
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "7grmcbiii3nr",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "minuw6j4mlma",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "12Dec",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "l4bf4hg5lxni",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "ps4fge4wvlr8",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "zijvdzuo35ez",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "11Nov",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "10Oct",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "lzi2vyrgaoz8",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "ycx31hfm9v22",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "11h3ozlq43ej",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "itz5cxdryo1r",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "09Sep",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "cfvx63d4e3a2",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "fn2g4b1t5am1",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "6jegbxken83e",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "bkebc8wxsbh2",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "08Aug",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "dgdqgsyiorhj",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "fkd3a6emcd6",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "wq3ak6bdp3uo",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "26JULY",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "7rsunmzlvoah",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "rj3sjnarym2f",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "hn3j3pote9h3",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "3w714fivsx9d",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "krachblus68i",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "ptokpe27oukl",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "2026LABOR",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "REDLUCK26",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "CNYJOY26",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "VALENTINE26",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "LOVE2026",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "HNY2026",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "GIFTTIME25",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "XMASJOY25",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "Trick25",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "Halloween25",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "AUTUMN25",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "HAPPYJUNE2025",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "DUANWU2025",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "DRAGONBOAT2025",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "2025LABOR",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "MAYGIFT2025",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "yearsnake",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "cny2025",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "happycny",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "KungFu2025",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "2024XMAS",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "qbe2wihs",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "THANKS24",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "adm8k1z",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "bntgra5j",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "e4mpoukl",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "wcyvdpjw",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "AUTUMN24",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "m471lfg2",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "7cwhhonb",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "6je3ticfk",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "f924tpx5u",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "32n9hl47u",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "47k7dnqyd",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "a9s4z24e",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "l7wr724xf",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "sbzac3dt",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "r4n971eox",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "id8zfx8",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "vyelnod2x",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "CHILD0601",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "0601CHILD",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "mkpwo85k",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "jqsc4ozd",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "MAYDAY2024",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "pesru6lw",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "c8p99nh9z",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "ec38lcjg",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "Easter24",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "ssx7b72y",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "2f7kwjov",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "ua97mqqt",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "Women24",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "ea7kg33",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "edirwmufdigs",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "24Valentine",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "r58br82hhyg8",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "2024Lunar",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "7hy1h8n7jb7w",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "yjq6sp55r56m",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "f6r9c9mha6sf",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "9vn79s47yd1o",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "NEWYEAR2024",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "KFSXMAS23",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "s1ykc2wmpvxm",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "ah9p547z93w6",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "vozr6a4wgevf",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "2y8j93toiwhv",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "Thanks23",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "5oc6ol7xif97",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "halloween23",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "ebm4srb44cux",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "hzwgu2y3t81h",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "cxrmbltbpp7l",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "7u1sg2ckn4gk",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "wzwje54zyugq",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "lfgkam3t1a2k",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "mtl7iefxh9d9",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "ykcqsct13p5o",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "ew5dr9gky6yy",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "r5issidpm27z",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "2zzp3ardrwpp",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "p56b4sa9iuvz",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "kjm1w17ybxy4",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "u897psac9clb",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "mm8cxt1rjuzc",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "6hgccgur",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "mhqo937qav87",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "zyevj61s3vkh",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "4l21inzo23ya",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "LOVEMOM",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "fz84ge76",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "1cgs3pqi57jd",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "bonus51",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "gsz6dbqet7gr",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "t4m4iqm62xkb",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "ty8aenp4myo1",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "acqr7698e2v3",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "clzk9qw53ccn",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "47f1xd1cs7ov",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "pgvwdlx2nya9",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "WELCOME",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "ST777",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "VIP777",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "GIFT777",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "CM777",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
+      "stale": false
+    },
+    {
+      "code": "BFF777",
+      "source": "https://ucngame.com/codes/avatars-saga-codes/",
+      "publisher": "UCNGame",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T17:21:57.677647+00:00",
       "stale": false
     }
   ],
   "items": [
+    {
+      "code": "0601CHILD",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "0601CHILD",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
+    },
+    {
+      "code": "08Aug",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "08Aug",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
+    },
+    {
+      "code": "09Sep",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "09Sep",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
+    },
     {
       "code": "10Oct",
       "status": "reported_active",
@@ -1270,7 +2821,84 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "10Oct",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "11Nov",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "11Nov",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
+    },
+    {
+      "code": "11h3ozlq43ej",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "11h3ozlq43ej",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
+    },
+    {
+      "code": "12Dec",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "12Dec",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -1282,7 +2910,7 @@
     },
     {
       "code": "1cgs3pqi57jd",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "1cgs3pqi57jd",
@@ -1303,19 +2931,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "1cgs3pqi57jd",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2,
-      "fresh_source_count": 1,
+      "source_count": 3,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "2024Lunar",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "2024Lunar",
@@ -1325,19 +2964,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "2024Lunar",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "2024XMAS",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "2024XMAS",
@@ -1347,19 +2997,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "2024XMAS",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "2025LABOR",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "2025LABOR",
@@ -1369,7 +3030,40 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "2025LABOR",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "2026LABOR",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "2026LABOR",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -1381,7 +3075,7 @@
     },
     {
       "code": "24Valentine",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "24Valentine",
@@ -1391,7 +3085,40 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "24Valentine",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "26JULY",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "26JULY",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -1403,7 +3130,7 @@
     },
     {
       "code": "2f7kwjov",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "2f7kwjov",
@@ -1413,19 +3140,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "2f7kwjov",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "2y8j93toiwhv",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "2y8j93toiwhv",
@@ -1435,19 +3173,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "2y8j93toiwhv",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "2zzp3ardrwpp",
-      "status": "unverified_stale",
+      "status": "reported_active",
       "sources": [
         {
           "code": "2zzp3ardrwpp",
@@ -1459,17 +3208,28 @@
           "expires_at": null,
           "observed_at": "2026-12-19T17:11:11.839487+00:00",
           "stale": true
+        },
+        {
+          "code": "2zzp3ardrwpp",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 0,
+      "source_count": 2,
+      "fresh_source_count": 1,
       "verified_in_game": false
     },
     {
       "code": "32n9hl47u",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "32n9hl47u",
@@ -1479,7 +3239,40 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "32n9hl47u",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "3w714fivsx9d",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "3w714fivsx9d",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -1491,7 +3284,7 @@
     },
     {
       "code": "47f1xd1cs7ov",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "47f1xd1cs7ov",
@@ -1512,19 +3305,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "47f1xd1cs7ov",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2,
-      "fresh_source_count": 1,
+      "source_count": 3,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "47k7dnqyd",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "47k7dnqyd",
@@ -1534,19 +3338,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "47k7dnqyd",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "4l21inzo23ya",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "4l21inzo23ya",
@@ -1567,19 +3382,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "4l21inzo23ya",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2,
-      "fresh_source_count": 1,
+      "source_count": 3,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "5oc6ol7xif97",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "5oc6ol7xif97",
@@ -1589,19 +3415,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "5oc6ol7xif97",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "6hgccgur",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "6hgccgur",
@@ -1622,19 +3459,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "6hgccgur",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2,
-      "fresh_source_count": 1,
+      "source_count": 3,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "6je3ticfk",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "6je3ticfk",
@@ -1644,7 +3492,40 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "6je3ticfk",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "6jegbxken83e",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "6jegbxken83e",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -1656,7 +3537,7 @@
     },
     {
       "code": "7cwhhonb",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "7cwhhonb",
@@ -1666,7 +3547,40 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "7cwhhonb",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "7grmcbiii3nr",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "7grmcbiii3nr",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -1678,7 +3592,7 @@
     },
     {
       "code": "7hy1h8n7jb7w",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "7hy1h8n7jb7w",
@@ -1688,7 +3602,40 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "7hy1h8n7jb7w",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "7rsunmzlvoah",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "7rsunmzlvoah",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -1700,7 +3647,7 @@
     },
     {
       "code": "7u1sg2ckn4gk",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "7u1sg2ckn4gk",
@@ -1710,19 +3657,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "7u1sg2ckn4gk",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "9vn79s47yd1o",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "9vn79s47yd1o",
@@ -1732,19 +3690,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "9vn79s47yd1o",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "AUTUMN24",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "AUTUMN24",
@@ -1754,14 +3723,25 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "AUTUMN24",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
@@ -1776,19 +3756,30 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "AUTUMN25",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "BFF777",
-      "status": "unverified_stale",
+      "status": "reported_active",
       "sources": [
         {
           "code": "BFF777",
@@ -1800,17 +3791,28 @@
           "expires_at": null,
           "observed_at": "2026-12-19T17:11:11.839487+00:00",
           "stale": true
+        },
+        {
+          "code": "BFF777",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 0,
+      "source_count": 2,
+      "fresh_source_count": 1,
       "verified_in_game": false
     },
     {
       "code": "CHILD0601",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "CHILD0601",
@@ -1820,19 +3822,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "CHILD0601",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "CM777",
-      "status": "unverified_stale",
+      "status": "reported_active",
       "sources": [
         {
           "code": "CM777",
@@ -1844,12 +3857,23 @@
           "expires_at": null,
           "observed_at": "2026-12-19T17:11:11.839487+00:00",
           "stale": true
+        },
+        {
+          "code": "CM777",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 0,
+      "source_count": 2,
+      "fresh_source_count": 1,
       "verified_in_game": false
     },
     {
@@ -1864,19 +3888,30 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "CNYJOY26",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "DRAGONBOAT2025",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "DRAGONBOAT2025",
@@ -1886,19 +3921,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "DRAGONBOAT2025",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "DUANWU2025",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "DUANWU2025",
@@ -1908,19 +3954,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "DUANWU2025",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "Easter24",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "Easter24",
@@ -1930,19 +3987,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "Easter24",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "GIFT777",
-      "status": "unverified_stale",
+      "status": "reported_active",
       "sources": [
         {
           "code": "GIFT777",
@@ -1954,17 +4022,50 @@
           "expires_at": null,
           "observed_at": "2026-12-19T17:11:11.839487+00:00",
           "stale": true
+        },
+        {
+          "code": "GIFT777",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 1,
+      "verified_in_game": false
+    },
+    {
+      "code": "GIFTTIME25",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "GIFTTIME25",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
       "source_count": 1,
-      "fresh_source_count": 0,
+      "fresh_source_count": 1,
       "verified_in_game": false
     },
     {
       "code": "HAPPYJUNE2025",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "HAPPYJUNE2025",
@@ -1974,7 +4075,62 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "HAPPYJUNE2025",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "HNY2026",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "HNY2026",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
+    },
+    {
+      "code": "Halloween25",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "Halloween25",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -2008,7 +4164,7 @@
     },
     {
       "code": "KFSXMAS23",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "KFSXMAS23",
@@ -2018,19 +4174,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "KFSXMAS23",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "KungFu2025",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "KungFu2025",
@@ -2040,7 +4207,40 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "KungFu2025",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "LOVE2026",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "LOVE2026",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -2052,7 +4252,7 @@
     },
     {
       "code": "LOVEMOM",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "LOVEMOM",
@@ -2073,19 +4273,52 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "LOVEMOM",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2,
+      "source_count": 3,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "MAYDAY2024",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "MAYDAY2024",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1,
       "fresh_source_count": 1,
       "verified_in_game": false
     },
     {
       "code": "MAYGIFT2025",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "MAYGIFT2025",
@@ -2095,19 +4328,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "MAYGIFT2025",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "NEWYEAR2024",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "NEWYEAR2024",
@@ -2117,14 +4361,25 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "NEWYEAR2024",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
@@ -2139,19 +4394,30 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "REDLUCK26",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "ST777",
-      "status": "unverified_stale",
+      "status": "reported_active",
       "sources": [
         {
           "code": "ST777",
@@ -2163,17 +4429,28 @@
           "expires_at": null,
           "observed_at": "2026-12-19T17:11:11.839487+00:00",
           "stale": true
+        },
+        {
+          "code": "ST777",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 0,
+      "source_count": 2,
+      "fresh_source_count": 1,
       "verified_in_game": false
     },
     {
       "code": "THANKS24",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "THANKS24",
@@ -2183,7 +4460,73 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "THANKS24",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "Thanks23",
+      "status": "conflicting_reports",
+      "sources": [
+        {
+          "code": "Thanks23",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "Thanks23",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "Trick25",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "Trick25",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -2194,18 +4537,18 @@
       "verified_in_game": false
     },
     {
-      "code": "Thanks23",
-      "status": "reported_expired",
+      "code": "VALENTINE26",
+      "status": "reported_active",
       "sources": [
         {
-          "code": "Thanks23",
-          "source": "https://gamepretty.com/kung-fu-saga-codes/",
-          "publisher": "GamePretty",
+          "code": "VALENTINE26",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
           "trust": "community",
-          "status": "reported_expired",
+          "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -2217,7 +4560,7 @@
     },
     {
       "code": "VIP777",
-      "status": "unverified_stale",
+      "status": "reported_active",
       "sources": [
         {
           "code": "VIP777",
@@ -2229,17 +4572,28 @@
           "expires_at": null,
           "observed_at": "2026-12-19T17:11:11.839487+00:00",
           "stale": true
+        },
+        {
+          "code": "VIP777",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 0,
+      "source_count": 2,
+      "fresh_source_count": 1,
       "verified_in_game": false
     },
     {
       "code": "WELCOME",
-      "status": "unverified_stale",
+      "status": "reported_active",
       "sources": [
         {
           "code": "WELCOME",
@@ -2251,17 +4605,28 @@
           "expires_at": null,
           "observed_at": "2026-12-19T17:11:11.839487+00:00",
           "stale": true
+        },
+        {
+          "code": "WELCOME",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 0,
+      "source_count": 2,
+      "fresh_source_count": 1,
       "verified_in_game": false
     },
     {
       "code": "Women24",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "Women24",
@@ -2271,7 +4636,40 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "Women24",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "XMASJOY25",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "XMASJOY25",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -2283,7 +4681,7 @@
     },
     {
       "code": "a9s4z24e",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "a9s4z24e",
@@ -2293,19 +4691,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "a9s4z24e",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "acqr7698e2v3",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "acqr7698e2v3",
@@ -2326,19 +4735,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "acqr7698e2v3",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2,
-      "fresh_source_count": 1,
+      "source_count": 3,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "adm8k1z",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "adm8k1z",
@@ -2348,19 +4768,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "adm8k1z",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "ah9p547z93w6",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "ah9p547z93w6",
@@ -2370,7 +4801,40 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "ah9p547z93w6",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "bkebc8wxsbh2",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "bkebc8wxsbh2",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -2382,7 +4846,7 @@
     },
     {
       "code": "bntgra5j",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "bntgra5j",
@@ -2392,19 +4856,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "bntgra5j",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "bonus51",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "bonus51",
@@ -2425,19 +4900,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "bonus51",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2,
-      "fresh_source_count": 1,
+      "source_count": 3,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "c8p99nh9z",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "c8p99nh9z",
@@ -2447,7 +4933,40 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "c8p99nh9z",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "cfvx63d4e3a2",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "cfvx63d4e3a2",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -2459,7 +4978,7 @@
     },
     {
       "code": "clzk9qw53ccn",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "clzk9qw53ccn",
@@ -2480,19 +4999,52 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "clzk9qw53ccn",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2,
+      "source_count": 3,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "cny2025",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "cny2025",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1,
       "fresh_source_count": 1,
       "verified_in_game": false
     },
     {
       "code": "cxrmbltbpp7l",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "cxrmbltbpp7l",
@@ -2502,7 +5054,62 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "cxrmbltbpp7l",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "dgdqgsyiorhj",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "dgdqgsyiorhj",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
+    },
+    {
+      "code": "e4mpoukl",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "e4mpoukl",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -2514,7 +5121,7 @@
     },
     {
       "code": "ea7kg33",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "ea7kg33",
@@ -2524,19 +5131,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "ea7kg33",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "ebm4srb44cux",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "ebm4srb44cux",
@@ -2546,19 +5164,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "ebm4srb44cux",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "ec38lcjg",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "ec38lcjg",
@@ -2568,19 +5197,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "ec38lcjg",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "edirwmufdigs",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "edirwmufdigs",
@@ -2590,7 +5230,7 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         },
         {
@@ -2601,19 +5241,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "edirwmufdigs",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "ew5dr9gky6yy",
-      "status": "unverified_stale",
+      "status": "reported_active",
       "sources": [
         {
           "code": "ew5dr9gky6yy",
@@ -2625,17 +5276,28 @@
           "expires_at": null,
           "observed_at": "2026-12-19T17:11:11.839487+00:00",
           "stale": true
+        },
+        {
+          "code": "ew5dr9gky6yy",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 0,
+      "source_count": 2,
+      "fresh_source_count": 1,
       "verified_in_game": false
     },
     {
       "code": "f6r9c9mha6sf",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "f6r9c9mha6sf",
@@ -2645,7 +5307,73 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "f6r9c9mha6sf",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "f924tpx5u",
+      "status": "conflicting_reports",
+      "sources": [
+        {
+          "code": "f924tpx5u",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "f924tpx5u",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "fkd3a6emcd6",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "fkd3a6emcd6",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -2656,18 +5384,18 @@
       "verified_in_game": false
     },
     {
-      "code": "f924tpx5u",
-      "status": "reported_expired",
+      "code": "fn2g4b1t5am1",
+      "status": "reported_active",
       "sources": [
         {
-          "code": "f924tpx5u",
-          "source": "https://gamepretty.com/kung-fu-saga-codes/",
-          "publisher": "GamePretty",
+          "code": "fn2g4b1t5am1",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
           "trust": "community",
-          "status": "reported_expired",
+          "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -2679,7 +5407,7 @@
     },
     {
       "code": "fz84ge76",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "fz84ge76",
@@ -2700,19 +5428,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "fz84ge76",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2,
-      "fresh_source_count": 1,
+      "source_count": 3,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "gsz6dbqet7gr",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "gsz6dbqet7gr",
@@ -2733,19 +5472,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "gsz6dbqet7gr",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2,
-      "fresh_source_count": 1,
+      "source_count": 3,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "halloween23",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "halloween23",
@@ -2755,7 +5505,62 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "halloween23",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "happycny",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "happycny",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
+    },
+    {
+      "code": "hn3j3pote9h3",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "hn3j3pote9h3",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -2767,7 +5572,7 @@
     },
     {
       "code": "hzwgu2y3t81h",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "hzwgu2y3t81h",
@@ -2777,19 +5582,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "hzwgu2y3t81h",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "id8zfx8",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "id8zfx8",
@@ -2799,14 +5615,25 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "id8zfx8",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
@@ -2821,7 +5648,40 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "itz5cxdryo1r",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "jqsc4ozd",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "jqsc4ozd",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -2833,7 +5693,7 @@
     },
     {
       "code": "kjm1w17ybxy4",
-      "status": "unverified_stale",
+      "status": "reported_active",
       "sources": [
         {
           "code": "kjm1w17ybxy4",
@@ -2845,27 +5705,38 @@
           "expires_at": null,
           "observed_at": "2026-12-19T17:11:11.839487+00:00",
           "stale": true
+        },
+        {
+          "code": "kjm1w17ybxy4",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 0,
+      "source_count": 2,
+      "fresh_source_count": 1,
       "verified_in_game": false
     },
     {
-      "code": "l7wr724xf",
-      "status": "reported_expired",
+      "code": "krachblus68i",
+      "status": "reported_active",
       "sources": [
         {
-          "code": "l7wr724xf",
-          "source": "https://gamepretty.com/kung-fu-saga-codes/",
-          "publisher": "GamePretty",
+          "code": "krachblus68i",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
           "trust": "community",
-          "status": "reported_expired",
+          "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -2876,8 +5747,63 @@
       "verified_in_game": false
     },
     {
+      "code": "l4bf4hg5lxni",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "l4bf4hg5lxni",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
+    },
+    {
+      "code": "l7wr724xf",
+      "status": "conflicting_reports",
+      "sources": [
+        {
+          "code": "l7wr724xf",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "l7wr724xf",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
       "code": "lfgkam3t1a2k",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "lfgkam3t1a2k",
@@ -2887,7 +5813,62 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "lfgkam3t1a2k",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "lzi2vyrgaoz8",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "lzi2vyrgaoz8",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
+    },
+    {
+      "code": "m471lfg2",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "m471lfg2",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -2899,7 +5880,7 @@
     },
     {
       "code": "mhqo937qav87",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "mhqo937qav87",
@@ -2920,29 +5901,40 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "mhqo937qav87",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2,
-      "fresh_source_count": 1,
+      "source_count": 3,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
-      "code": "mkpwo85k",
-      "status": "reported_expired",
+      "code": "minuw6j4mlma",
+      "status": "reported_active",
       "sources": [
         {
-          "code": "mkpwo85k",
-          "source": "https://gamepretty.com/kung-fu-saga-codes/",
-          "publisher": "GamePretty",
+          "code": "minuw6j4mlma",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
           "trust": "community",
-          "status": "reported_expired",
+          "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -2953,8 +5945,41 @@
       "verified_in_game": false
     },
     {
+      "code": "mkpwo85k",
+      "status": "conflicting_reports",
+      "sources": [
+        {
+          "code": "mkpwo85k",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "mkpwo85k",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
       "code": "mm8cxt1rjuzc",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "mm8cxt1rjuzc",
@@ -2975,19 +6000,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "mm8cxt1rjuzc",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2,
-      "fresh_source_count": 1,
+      "source_count": 3,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "mtl7iefxh9d9",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "mtl7iefxh9d9",
@@ -3008,19 +6044,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "mtl7iefxh9d9",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2,
-      "fresh_source_count": 1,
+      "source_count": 3,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "p56b4sa9iuvz",
-      "status": "unverified_stale",
+      "status": "reported_active",
       "sources": [
         {
           "code": "p56b4sa9iuvz",
@@ -3032,17 +6079,28 @@
           "expires_at": null,
           "observed_at": "2026-12-19T17:11:11.839487+00:00",
           "stale": true
+        },
+        {
+          "code": "p56b4sa9iuvz",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 0,
+      "source_count": 2,
+      "fresh_source_count": 1,
       "verified_in_game": false
     },
     {
       "code": "pesru6lw",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "pesru6lw",
@@ -3052,19 +6110,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "pesru6lw",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "pgvwdlx2nya9",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "pgvwdlx2nya9",
@@ -3085,19 +6154,74 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "pgvwdlx2nya9",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2,
+      "source_count": 3,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "ps4fge4wvlr8",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "ps4fge4wvlr8",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
+    },
+    {
+      "code": "ptokpe27oukl",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "ptokpe27oukl",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1,
       "fresh_source_count": 1,
       "verified_in_game": false
     },
     {
       "code": "qbe2wihs",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "qbe2wihs",
@@ -3107,19 +6231,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "qbe2wihs",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "r4n971eox",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "r4n971eox",
@@ -3129,19 +6264,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "r4n971eox",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "r58br82hhyg8",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "r58br82hhyg8",
@@ -3151,19 +6297,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "r58br82hhyg8",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "r5issidpm27z",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "r5issidpm27z",
@@ -3184,29 +6341,40 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "r5issidpm27z",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2,
-      "fresh_source_count": 1,
+      "source_count": 3,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
-      "code": "s1ykc2wmpvxm",
-      "status": "reported_expired",
+      "code": "rj3sjnarym2f",
+      "status": "reported_active",
       "sources": [
         {
-          "code": "s1ykc2wmpvxm",
-          "source": "https://gamepretty.com/kung-fu-saga-codes/",
-          "publisher": "GamePretty",
+          "code": "rj3sjnarym2f",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
           "trust": "community",
-          "status": "reported_expired",
+          "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -3217,8 +6385,41 @@
       "verified_in_game": false
     },
     {
+      "code": "s1ykc2wmpvxm",
+      "status": "conflicting_reports",
+      "sources": [
+        {
+          "code": "s1ykc2wmpvxm",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "s1ykc2wmpvxm",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
       "code": "sbzac3dt",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "sbzac3dt",
@@ -3228,7 +6429,40 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "sbzac3dt",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "ssx7b72y",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "ssx7b72y",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -3240,7 +6474,7 @@
     },
     {
       "code": "t4m4iqm62xkb",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "t4m4iqm62xkb",
@@ -3261,19 +6495,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "t4m4iqm62xkb",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2,
-      "fresh_source_count": 1,
+      "source_count": 3,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "ty8aenp4myo1",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "ty8aenp4myo1",
@@ -3294,19 +6539,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "ty8aenp4myo1",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2,
-      "fresh_source_count": 1,
+      "source_count": 3,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "u897psac9clb",
-      "status": "unverified_stale",
+      "status": "reported_active",
       "sources": [
         {
           "code": "u897psac9clb",
@@ -3318,17 +6574,28 @@
           "expires_at": null,
           "observed_at": "2026-12-19T17:11:11.839487+00:00",
           "stale": true
+        },
+        {
+          "code": "u897psac9clb",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 0,
+      "source_count": 2,
+      "fresh_source_count": 1,
       "verified_in_game": false
     },
     {
       "code": "ua97mqqt",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "ua97mqqt",
@@ -3338,19 +6605,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "ua97mqqt",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "vozr6a4wgevf",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "vozr6a4wgevf",
@@ -3360,7 +6638,40 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "vozr6a4wgevf",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "vyelnod2x",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "vyelnod2x",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -3372,7 +6683,7 @@
     },
     {
       "code": "wcyvdpjw",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "wcyvdpjw",
@@ -3382,7 +6693,40 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "wcyvdpjw",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "wq3ak6bdp3uo",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "wq3ak6bdp3uo",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -3394,7 +6738,7 @@
     },
     {
       "code": "wzwje54zyugq",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "wzwje54zyugq",
@@ -3404,14 +6748,25 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "wzwje54zyugq",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
@@ -3426,19 +6781,30 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "ycx31hfm9v22",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "yearsnake",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "yearsnake",
@@ -3448,19 +6814,30 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "yearsnake",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1,
-      "fresh_source_count": 1,
+      "source_count": 2,
+      "fresh_source_count": 2,
       "verified_in_game": false
     },
     {
       "code": "yjq6sp55r56m",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "yjq6sp55r56m",
@@ -3470,7 +6847,84 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "yjq6sp55r56m",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "ykcqsct13p5o",
+      "status": "conflicting_reports",
+      "sources": [
+        {
+          "code": "ykcqsct13p5o",
+          "source": "https://www.gamezebo.com/walkthroughs/kung-fu-saga-codes/",
+          "publisher": "Gamezebo",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:11:11.839487+00:00",
+          "stale": true
+        },
+        {
+          "code": "ykcqsct13p5o",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "ykcqsct13p5o",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 3,
+      "fresh_source_count": 2,
+      "verified_in_game": false
+    },
+    {
+      "code": "zijvdzuo35ez",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "zijvdzuo35ez",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
@@ -3481,41 +6935,8 @@
       "verified_in_game": false
     },
     {
-      "code": "ykcqsct13p5o",
-      "status": "reported_expired",
-      "sources": [
-        {
-          "code": "ykcqsct13p5o",
-          "source": "https://www.gamezebo.com/walkthroughs/kung-fu-saga-codes/",
-          "publisher": "Gamezebo",
-          "trust": "community",
-          "status": "reported_active",
-          "region": "unknown",
-          "expires_at": null,
-          "observed_at": "2026-12-19T17:11:11.839487+00:00",
-          "stale": true
-        },
-        {
-          "code": "ykcqsct13p5o",
-          "source": "https://gamepretty.com/kung-fu-saga-codes/",
-          "publisher": "GamePretty",
-          "trust": "community",
-          "status": "reported_expired",
-          "region": "unknown",
-          "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
-          "stale": false
-        }
-      ],
-      "region": "unknown",
-      "expires_at": null,
-      "source_count": 2,
-      "fresh_source_count": 1,
-      "verified_in_game": false
-    },
-    {
       "code": "zyevj61s3vkh",
-      "status": "reported_expired",
+      "status": "conflicting_reports",
       "sources": [
         {
           "code": "zyevj61s3vkh",
@@ -3536,14 +6957,25 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T17:18:12.780989+00:00",
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
+          "stale": false
+        },
+        {
+          "code": "zyevj61s3vkh",
+          "source": "https://ucngame.com/codes/avatars-saga-codes/",
+          "publisher": "UCNGame",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T17:21:57.677647+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2,
-      "fresh_source_count": 1,
+      "source_count": 3,
+      "fresh_source_count": 2,
       "verified_in_game": false
     }
   ],

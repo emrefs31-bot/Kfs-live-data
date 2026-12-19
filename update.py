@@ -5,7 +5,7 @@ from urllib3.util.retry import Retry
 from bs4 import BeautifulSoup
 ROOT=pathlib.Path(__file__).parent
 NOW=datetime.datetime.now(datetime.timezone.utc).isoformat(); DAY=NOW[:10]
-UA='KFS-Live-Data/2.3'; S=requests.Session(); S.headers['User-Agent']=UA
+UA='KFS-Live-Data/2.4'; S=requests.Session(); S.headers['User-Agent']=UA
 
 # Retry temporary failures only. Respect access denials and crawl rules.
 S.mount('https://', requests.adapters.HTTPAdapter(max_retries=Retry(
@@ -142,7 +142,38 @@ def legacy_prices(s,src,rates):
     break
    p=p.parent
  return list(out.values())
+def failure_reason(exc):
+ response=getattr(exc,'response',None)
+ status=getattr(response,'status_code',None)
+ if status==403: return 'access_denied'
+ if status==404: return 'not_found'
+ if status==429: return 'rate_limited'
+ if status and status>=500: return 'service_unavailable'
+ if isinstance(exc, requests.RequestException): return 'network_error'
+ if 'robots.txt' in str(exc): return 'robots_disallowed'
+ if str(exc)=='No records parsed': return 'no_records'
+ return 'unexpected_error'
+
+def ucn_codes(s,src):
+ name,url,trust=src
+ result={}
+ for table in s.select('table'):
+  heading=table.find_previous(['h2','h3'])
+  if not heading or heading.get_text(' ',strip=True).lower()!='new gift codes for kung fu saga': continue
+  if [th.get_text(strip=True).upper() for th in table.select('thead th')]!=['CODE','REWARDS']: continue
+  for tr in table.select('tbody tr'):
+   cells=tr.find_all('td',recursive=False)
+   if len(cells)!=2: continue
+   code=cells[0].get_text(strip=True)
+   if not re.fullmatch(r'[A-Za-z0-9_-]{4,32}',code): continue
+   expired=tr.select_one('del,s,strike') or 'expired' in tr.get_text().lower()
+   result[code]=dict(code=code,source=url,publisher=name,trust=trust,
+     status='reported_expired' if expired else 'reported_active',
+     region='unknown',expires_at=None,observed_at=NOW)
+ return list(result.values())
+
 def codes(s,src):
+ if src[0]=='UCNGame': return ucn_codes(s,src)
  name,url,trust=src; out=[]; status=None
  for el in s.select('h2,h3,h4,h5,p,li'):
   t=el.get_text(' ',strip=True)
@@ -165,7 +196,7 @@ def run():
  try:
   r=S.get('https://api.frankfurter.dev/v1/latest?base=TRY&symbols=USD,EUR,GBP',timeout=20); r.raise_for_status(); j=r.json(); fx={'date':j['date'],'rates':{'TRY':1,**{k:1/v for k,v in j['rates'].items() if v>0}},'source':r.url}; save('fx.json',fx)
  except Exception: pass
- report={'environment':'github-actions' if os.getenv('GITHUB_ACTIONS') else 'local','version':'2.3','checked_at':NOW,'checks':[]}; history=load('history.json',[])
+ report={'environment':'github-actions' if os.getenv('GITHUB_ACTIONS') else 'local','version':'2.4','checked_at':NOW,'checks':[]}; history=load('history.json',[])
  for kind in ['prices','codes']:
   old=load(kind+'.json',{'raw_items':[]}); rows=old.get('raw_items',[]); success=False
   if kind=='prices': rows=[r for r in rows if r['source'] in {src[1] for src in cfg[kind]}]
@@ -177,12 +208,19 @@ def run():
      pending=[int(n) for n in re.findall(r'Kung\s*Fu\s*Saga\s+(\d+)\s+Elmas[^₺]{0,35}?\b0[.,]00\s+TL\s+Tedarik Aşamasında',page.get_text(' ',strip=True),re.I)]
     if not found and not pending: raise ValueError('No records parsed')
     keys={r['code'] for r in found} if kind=='codes' else set(); rows=[r for r in rows if r['source']!=src[1] or (kind=='codes' and r['code'] not in keys) or (kind=='prices' and (r['diamonds'],r['region']) not in {(f['diamonds'],f['region']) for f in found})]+found; success=True; report['checks'].append({'source':src[1],'name':src[0],'kind':kind,'ok':True,'count':len(found), 'pending_diamonds':pending})
-   except Exception as e: report['checks'].append({'source':src[1],'name':src[0],'kind':kind,'ok':False,'error':str(e)[:200]})
+   except Exception as e: report['checks'].append({'source':src[1],'name':src[0],'kind':kind,'ok':False,'reason':failure_reason(e),'error':str(e)[:200]})
   for r in rows: r['stale']=r['observed_at']!=NOW
   items=merge_codes(rows) if kind=='codes' else sorted(rows,key=lambda r:(r['region'],r['diamonds'],r['stale'],r['stock']!='in_stock',r['price_try'] is None,r['price_try'] or float('inf')))
   payload={'checked_at':NOW,'last_success_at':NOW if success else old.get('last_success_at'),'raw_items':rows,'items':items,'fx_date':fx.get('date') if kind=='prices' else None}
   if kind=='prices':
    verified,other=split_prices(items)
+   for check in report['checks']:
+    source_rows=[r for r in items if r['source']==check['source']]
+    check['verified']=sum(r['source']==check['source'] for r in verified)
+    check['last_seen']=max((r['observed_at'] for r in source_rows),default=None)
+   payload['stock_unknown']=[r for r in other if not r['stale'] and r['stock']=='unknown']
+   payload['out_of_stock']=[r for r in other if not r['stale'] and r['stock']=='out_of_stock']
+   payload['source_checks']=list(report['checks'])
    payload.update(items=verified,verified_in_stock_items=verified,unverified_items=other)
    report['prices']={'fresh':sum(not r['stale'] for r in items),'verified':len(verified),'stale':sum(r['stale'] for r in items)}
   save(kind+'.json',payload)
@@ -194,7 +232,8 @@ def run():
    save('history.json',history[-20000:])
  # Discovery via public search feed; candidates never auto-enabled.
  candidates=load('discovery.json',{'items':[]}); found=[]
- for domain in cfg['discovery_domains']:
+ report['discovery']='enabled' if os.getenv('KFS_SKIP_DISCOVERY')!='1' else 'skipped'
+ for domain in (cfg['discovery_domains'] if report['discovery']=='enabled' else []):
   try:
    q='site:'+domain+' "Kung Fu Saga"'; r=S.get('https://www.bing.com/search',params={'q':q,'format':'rss'},timeout=10); r.raise_for_status(); xml=BeautifulSoup(r.content,'xml')
    for item in xml.find_all('item')[:3]:
@@ -202,6 +241,11 @@ def run():
     if host==domain or host.endswith('.'+domain): found.append({'url':url,'domain':domain,'status':'review_required'})
   except Exception: continue
  if found: candidates={'items':list({r['url']:r for r in candidates['items']+found}.values()),'checked_at':NOW}
- report['summary']={'successful':sum(c['ok'] for c in report['checks']),'failed':sum(not c['ok'] for c in report['checks'])}; save('discovery.json',candidates); save('report.json',report)
+ report['summary']={'successful':sum(c['ok'] for c in report['checks']),'failed':sum(not c['ok'] for c in report['checks'])}; save('discovery.json',candidates)
+ report['status']='partial' if report['summary']['failed'] else 'complete'
+ save('report.json',report)
+ for check in report['checks']:
+  if not check['ok']: print('::warning::',check['name'],check['reason'])
+ if not report['prices']['verified']: print('::warning::No verified offers')
 if __name__=='__main__': run()
 

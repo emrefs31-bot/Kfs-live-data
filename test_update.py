@@ -47,4 +47,31 @@ class OfferTests(unittest.TestCase):
  def test_regions(self):
   rows=self.parse('<div>Kung Fu Saga 66 Elmas TR 45 TL</div><div>Kung Fu Saga 66 Elmas Global 55 TL</div>')
   self.assertEqual({r['region'] for r in rows},{'TR','Global'})
+
+class RecoveryTests(unittest.TestCase):
+ def test_ucn(self):
+  html='<h3>New gift codes for Kung Fu Saga</h3><table><thead><tr><th>CODE</th><th>REWARDS</th></tr></thead><tbody><tr><td>New777</td><td>Silver</td></tr><tr><td><del>Old777</del></td><td>Coins</td></tr></tbody></table>'
+  def parse(h): return codes(BeautifulSoup(h,'html.parser'),['UCNGame','x','community'])
+  self.assertEqual([r['status'] for r in parse(html)],['reported_active','reported_expired'])
+  self.assertFalse(merge_codes(parse(html))[0]['verified_in_game'])
+  self.assertEqual(parse(html.replace('Kung Fu Saga','Other')),[])
+ def test_http(self):
+  import update as u
+  for status,reason in [(403,'access_denied'),(404,'not_found'),(503,'service_unavailable')]:
+   r=u.requests.Response()
+   r.status_code=status
+   self.assertEqual(u.failure_reason(u.requests.HTTPError(response=r)),reason)
+ def test_failed_source(self):
+  import update as u, tempfile, pathlib
+  from unittest.mock import patch
+  with tempfile.TemporaryDirectory() as d, patch.object(u,'ROOT',pathlib.Path(d)), patch.object(u.S,'get',side_effect=OSError), patch.object(u,'fetch',side_effect=u.requests.Timeout):
+   u.save('sources.json',dict(prices=[['Shop','x','TR']],codes=[],discovery_domains=[]))
+   u.save('prices.json',dict(raw_items=[dict(source='x',region='TR',diamonds=66,price_try=9,stock='in_stock',observed_at='2025-01-01')]))
+   u.run()
+   p=u.load('prices.json',{})
+   self.assertEqual(p['items'],[])
+   self.assertTrue(p['unverified_items'][0]['stale'])
+   self.assertEqual(p['source_checks'][0]['reason'],'network_error')
+   self.assertEqual(u.load('report.json',{})['status'],'partial')
+
 if __name__=='__main__': unittest.main()
