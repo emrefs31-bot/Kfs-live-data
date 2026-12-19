@@ -1,0 +1,59 @@
+{
+  "items": [
+    {
+      "name": "EPN Game",
+      "url": "https://www.epngame.com/oyun/kung-fu-saga/kung-fu-saga-elmas",
+      "region": "TR"
+    },
+    {
+      "name": "Kabasakal",
+      "url": "https://kabasakalonline.com/tr/kung-fu-saga/elmas",
+      "region": "unknown"
+    },
+    {
+      "name": "Inovapin",
+      "url": "https://www.inovapin.com/kung-fu-saga-elmas-c-109",
+      "region": "unknown"
+    },
+    {
+      "name": "ByNoGame",
+      "url": "https://www.bynogame.com/tr/kung-fu-saga-c-416",
+      "region": "unknown"
+    },
+    {
+      "name": "Epicbase",
+      "url": "https://epicbase.com.tr/epin?oyun=kung-fu-saga",
+      "region": "unknown"
+    },
+    {
+      "name": "Oyuneks",
+      "url": "https://www.oyuneks.com/",
+      "region": "unknown"
+    },
+    {
+      "name": "Oyunfor",
+      "url": "https://www.oyunfor.com/",
+      "region": "unknown"
+    },
+    {
+      "name": "Epindigital",
+      "url": "https://www.epindigital.com/kung-fu-saga-elmas-c-172",
+      "region": "unknown"
+    },
+    {
+      "name": "UlasGame",
+      "url": "https://ulasgame.com.tr/kung-fu-saga-satin-al",
+      "region": "unknown"
+    },
+    {
+      "name": "Dijipin",
+      "url": "https://www.dijipin.com/",
+      "region": "unknown"
+    },
+    {
+      "name": "Zeyrek Store",
+      "url": "https://www.zeyrekstore.com/tr/kung-fu-saga-elmas",
+      "region": "unknown"
+    }
+  ]
+}
