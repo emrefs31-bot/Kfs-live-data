@@ -1,1 +1,10 @@
-{"rates":{"TRY":1}}
+{
+  "date": "2026-12-18",
+  "rates": {
+    "TRY": 1,
+    "EUR": 55.035773252614206,
+    "GBP": 65.79380222383051,
+    "USD": 51.41652527122217
+  },
+  "source": "https://api.frankfurter.dev/v1/latest?base=TRY&symbols=USD,EUR,GBP"
+}

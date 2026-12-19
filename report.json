@@ -1,1 +1,50 @@
-{"checks":[]}
+{
+  "checked_at": "2026-12-19T16:17:26.127473+00:00",
+  "checks": [
+    {
+      "source": "https://kabasakalonline.com/tr/kung-fu-saga/elmas",
+      "ok": false,
+      "error": "403 Client Error: Forbidden for url: https://kabasakalonline.com/tr/kung-fu-saga/elmas"
+    },
+    {
+      "source": "https://www.inovapin.com/kung-fu-saga-2160-elmas-p-634",
+      "ok": false,
+      "error": "No records parsed"
+    },
+    {
+      "source": "https://www.epngame.com/oyun/kung-fu-saga/kung-fu-saga-elmas",
+      "ok": true,
+      "count": 9
+    },
+    {
+      "source": "https://epinovasystems.com/kategori/kungfu-saga",
+      "ok": false,
+      "error": "404 Client Error: Not Found for url: https://www.epinovasystems.com/kategori/kungfu-saga"
+    },
+    {
+      "source": "https://www.bynogame.com/tr/kung-fu-saga-c-416",
+      "ok": false,
+      "error": "403 Client Error: Forbidden for url: https://www.bynogame.com/tr/kung-fu-saga-c-416"
+    },
+    {
+      "source": "https://www.noepin.com/kung-fu-saga-elmas-c-161",
+      "ok": false,
+      "error": "HTTPSConnectionPool(host='www.noepin.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host='www.noepin.com', port=443): Failed to resolve 'ww"
+    },
+    {
+      "source": "https://epicbase.com.tr/epin?oyun=kung-fu-saga",
+      "ok": false,
+      "error": "No records parsed"
+    },
+    {
+      "source": "https://www.mrguider.org/codes/kung-fu-saga-codes/",
+      "ok": false,
+      "error": "403 Client Error: Forbidden for url: https://www.mrguider.org/robots.txt"
+    },
+    {
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "ok": true,
+      "count": 83
+    }
+  ]
+}

@@ -1,1 +1,2573 @@
-{"items":[],"raw_items":[],"last_success_at":null}
+{
+  "checked_at": "2026-12-19T16:17:26.127473+00:00",
+  "last_success_at": "2026-12-19T16:17:26.127473+00:00",
+  "raw_items": [
+    {
+      "code": "10Oct",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "ycx31hfm9v22",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "itz5cxdryo1r",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "CNYJOY26",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "REDLUCK26",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "AUTUMN25",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_active",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "HAPPYJUNE2025",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "DUANWU2025",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "DRAGONBOAT2025",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "2025LABOR",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "MAYGIFT2025",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "yearsnake",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "KungFu2025",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "2024XMAS",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "qbe2wihs",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "THANKS24",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "adm8k1z",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "bntgra5j",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "wcyvdpjw",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "AUTUMN24",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "7cwhhonb",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "6je3ticfk",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "f924tpx5u",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "32n9hl47u",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "47k7dnqyd",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "a9s4z24e",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "l7wr724xf",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "sbzac3dt",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "r4n971eox",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "id8zfx8",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "CHILD0601",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "mkpwo85k",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "pesru6lw",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "c8p99nh9z",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "ec38lcjg",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "Easter24",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "2f7kwjov",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "ua97mqqt",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "Women24",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "ea7kg33",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "edirwmufdigs",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "24Valentine",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "r58br82hhyg8",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "2024Lunar",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "7hy1h8n7jb7w",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "yjq6sp55r56m",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "f6r9c9mha6sf",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "9vn79s47yd1o",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "NEWYEAR2024",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "KFSXMAS23",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "s1ykc2wmpvxm",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "ah9p547z93w6",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "vozr6a4wgevf",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "2y8j93toiwhv",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "Thanks23",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "5oc6ol7xif97",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "edirwmufdigs",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "halloween23",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "ebm4srb44cux",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "hzwgu2y3t81h",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "cxrmbltbpp7l",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "7u1sg2ckn4gk",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "wzwje54zyugq",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "lfgkam3t1a2k",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "mtl7iefxh9d9",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "ykcqsct13p5o",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "r5issidpm27z",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "mm8cxt1rjuzc",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "6hgccgur",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "mhqo937qav87",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "zyevj61s3vkh",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "4l21inzo23ya",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "LOVEMOM",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "fz84ge76",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "1cgs3pqi57jd",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "bonus51",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "gsz6dbqet7gr",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "t4m4iqm62xkb",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "ty8aenp4myo1",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "acqr7698e2v3",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "clzk9qw53ccn",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "47f1xd1cs7ov",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    },
+    {
+      "code": "pgvwdlx2nya9",
+      "source": "https://gamepretty.com/kung-fu-saga-codes/",
+      "publisher": "GamePretty",
+      "trust": "community",
+      "status": "reported_expired",
+      "region": "unknown",
+      "expires_at": null,
+      "observed_at": "2026-12-19T16:17:26.127473+00:00",
+      "stale": false
+    }
+  ],
+  "items": [
+    {
+      "code": "10Oct",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "10Oct",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "1cgs3pqi57jd",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "1cgs3pqi57jd",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "2024Lunar",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "2024Lunar",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "2024XMAS",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "2024XMAS",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "2025LABOR",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "2025LABOR",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "24Valentine",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "24Valentine",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "2f7kwjov",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "2f7kwjov",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "2y8j93toiwhv",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "2y8j93toiwhv",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "32n9hl47u",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "32n9hl47u",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "47f1xd1cs7ov",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "47f1xd1cs7ov",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "47k7dnqyd",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "47k7dnqyd",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "4l21inzo23ya",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "4l21inzo23ya",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "5oc6ol7xif97",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "5oc6ol7xif97",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "6hgccgur",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "6hgccgur",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "6je3ticfk",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "6je3ticfk",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "7cwhhonb",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "7cwhhonb",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "7hy1h8n7jb7w",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "7hy1h8n7jb7w",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "7u1sg2ckn4gk",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "7u1sg2ckn4gk",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "9vn79s47yd1o",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "9vn79s47yd1o",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "AUTUMN24",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "AUTUMN24",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "AUTUMN25",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "AUTUMN25",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "CHILD0601",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "CHILD0601",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "CNYJOY26",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "CNYJOY26",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "DRAGONBOAT2025",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "DRAGONBOAT2025",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "DUANWU2025",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "DUANWU2025",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "Easter24",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "Easter24",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "HAPPYJUNE2025",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "HAPPYJUNE2025",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "KFSXMAS23",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "KFSXMAS23",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "KungFu2025",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "KungFu2025",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "LOVEMOM",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "LOVEMOM",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "MAYGIFT2025",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "MAYGIFT2025",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "NEWYEAR2024",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "NEWYEAR2024",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "REDLUCK26",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "REDLUCK26",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "THANKS24",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "THANKS24",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "Thanks23",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "Thanks23",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "Women24",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "Women24",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "a9s4z24e",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "a9s4z24e",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "acqr7698e2v3",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "acqr7698e2v3",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "adm8k1z",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "adm8k1z",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "ah9p547z93w6",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "ah9p547z93w6",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "bntgra5j",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "bntgra5j",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "bonus51",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "bonus51",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "c8p99nh9z",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "c8p99nh9z",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "clzk9qw53ccn",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "clzk9qw53ccn",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "cxrmbltbpp7l",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "cxrmbltbpp7l",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "ea7kg33",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "ea7kg33",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "ebm4srb44cux",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "ebm4srb44cux",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "ec38lcjg",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "ec38lcjg",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "edirwmufdigs",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "edirwmufdigs",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        },
+        {
+          "code": "edirwmufdigs",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "f6r9c9mha6sf",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "f6r9c9mha6sf",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "f924tpx5u",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "f924tpx5u",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "fz84ge76",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "fz84ge76",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "gsz6dbqet7gr",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "gsz6dbqet7gr",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "halloween23",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "halloween23",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "hzwgu2y3t81h",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "hzwgu2y3t81h",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "id8zfx8",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "id8zfx8",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "itz5cxdryo1r",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "itz5cxdryo1r",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "l7wr724xf",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "l7wr724xf",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "lfgkam3t1a2k",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "lfgkam3t1a2k",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "mhqo937qav87",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "mhqo937qav87",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "mkpwo85k",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "mkpwo85k",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "mm8cxt1rjuzc",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "mm8cxt1rjuzc",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "mtl7iefxh9d9",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "mtl7iefxh9d9",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "pesru6lw",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "pesru6lw",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "pgvwdlx2nya9",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "pgvwdlx2nya9",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "qbe2wihs",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "qbe2wihs",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "r4n971eox",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "r4n971eox",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "r58br82hhyg8",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "r58br82hhyg8",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "r5issidpm27z",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "r5issidpm27z",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "s1ykc2wmpvxm",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "s1ykc2wmpvxm",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "sbzac3dt",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "sbzac3dt",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "t4m4iqm62xkb",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "t4m4iqm62xkb",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "ty8aenp4myo1",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "ty8aenp4myo1",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "ua97mqqt",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "ua97mqqt",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "vozr6a4wgevf",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "vozr6a4wgevf",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "wcyvdpjw",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "wcyvdpjw",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "wzwje54zyugq",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "wzwje54zyugq",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "ycx31hfm9v22",
+      "status": "reported_active",
+      "sources": [
+        {
+          "code": "ycx31hfm9v22",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_active",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "yearsnake",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "yearsnake",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "yjq6sp55r56m",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "yjq6sp55r56m",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "ykcqsct13p5o",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "ykcqsct13p5o",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    },
+    {
+      "code": "zyevj61s3vkh",
+      "status": "reported_expired",
+      "sources": [
+        {
+          "code": "zyevj61s3vkh",
+          "source": "https://gamepretty.com/kung-fu-saga-codes/",
+          "publisher": "GamePretty",
+          "trust": "community",
+          "status": "reported_expired",
+          "region": "unknown",
+          "expires_at": null,
+          "observed_at": "2026-12-19T16:17:26.127473+00:00",
+          "stale": false
+        }
+      ],
+      "region": "unknown",
+      "expires_at": null,
+      "source_count": 1
+    }
+  ],
+  "fx_date": null
+}
