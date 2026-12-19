@@ -186,6 +186,27 @@ def codes(s,src):
   if re.fullmatch(r'[A-Za-z0-9]{4,32}',token) and (re.fullmatch(r'[A-Za-z0-9]{4,32}(?:\s*\(New!\))?',t,re.I) or re.match(r'^[A-Za-z0-9]{4,32}\s*[=:–—]',t) or el.select_one('del,s,strike')): out.append({'code':token,'source':url,'publisher':name,'trust':trust,'status':'reported_expired' if el.select_one('del,s,strike') else status,'region':'unknown','expires_at':None,'observed_at':NOW})
  return out
 
+def reviewed_codes(cfg,src):
+ # Separately reviewed public search evidence, never direct access success.
+ review=cfg.get('web_reviews',{}).get(src[0],{})
+ if review.get('source')!=src[1] or review.get('method')!='public_web_search': return []
+ try:
+  observed=datetime.datetime.fromisoformat(review['checked_at'].replace('Z','+00:00'))
+  now=datetime.datetime.fromisoformat(NOW)
+  age=(now-observed).total_seconds()
+  page_day=datetime.date.fromisoformat(review['page_checked_on'])
+  page_age=(now.date()-page_day).days
+  if not 0<=age<=86400 or not 0<=page_age<=2: return []
+ except (KeyError,ValueError,TypeError,AttributeError): return []
+ out={}
+ for item in review.get('items',[]):
+  code=item.get('code',''); status=item.get('status')
+  if not re.fullmatch(r'[A-Za-z0-9_-]{4,32}',code) or status not in ('reported_active','reported_expired'): continue
+  out[code]=dict(code=code,source=src[1],publisher=src[0],trust=src[2],status=status,
+    region='unknown',expires_at=None,observed_at=review['checked_at'],
+    method='public_web_search',source_added_at=item.get('source_added_at'))
+ return list(out.values())
+
 def merge_codes(rows):
  groups={}
  for r in rows: groups.setdefault(r['code'],[]).append(r)
@@ -204,9 +225,9 @@ def run():
   if not track_prices: raise RuntimeError('Price tracking disabled')
   r=S.get('https://api.frankfurter.dev/v1/latest?base=TRY&symbols=USD,EUR,GBP',timeout=20); r.raise_for_status(); j=r.json(); fx={'date':j['date'],'rates':{'TRY':1,**{k:1/v for k,v in j['rates'].items() if v>0}},'source':r.url}; save('fx.json',fx)
  except Exception: pass
- report={'environment':'github-actions' if os.getenv('GITHUB_ACTIONS') else 'local','version':'2.4','checked_at':NOW,'checks':[]}; history=load('history.json',[])
+ report={'environment':'github-actions' if os.getenv('GITHUB_ACTIONS') else 'local','version':'2.5','checked_at':NOW,'checks':[]}; history=load('history.json',[])
  for kind in (['prices','codes'] if track_prices else ['codes']):
-  old=load(kind+'.json',{'raw_items':[]}); rows=old.get('raw_items',[]); success=False
+  old=load(kind+'.json',{'raw_items':[]}); rows=old.get('raw_items',[]); success=False; reviewed_keys=set()
   if kind=='prices': rows=[r for r in rows if r['source'] in {src[1] for src in cfg[kind]}]
   for src in cfg[kind]:
    try:
@@ -216,8 +237,18 @@ def run():
      pending=[int(n) for n in re.findall(r'Kung\s*Fu\s*Saga\s+(\d+)\s+Elmas[^₺]{0,35}?\b0[.,]00\s+TL\s+Tedarik Aşamasında',page.get_text(' ',strip=True),re.I)]
     if not found and not pending: raise ValueError('No records parsed')
     keys={r['code'] for r in found} if kind=='codes' else set(); rows=[r for r in rows if r['source']!=src[1] or (kind=='codes' and r['code'] not in keys) or (kind=='prices' and (r['diamonds'],r['region']) not in {(f['diamonds'],f['region']) for f in found})]+found; success=True; report['checks'].append({'source':src[1],'name':src[0],'kind':kind,'ok':True,'count':len(found), 'pending_diamonds':pending})
-   except Exception as e: report['checks'].append({'source':src[1],'name':src[0],'kind':kind,'ok':False,'reason':failure_reason(e),'error':str(e)[:200]})
-  for r in rows: r['stale']=r['observed_at']!=NOW
+   except Exception as e:
+    check={'source':src[1],'name':src[0],'kind':kind,'ok':False,'reason':failure_reason(e),'error':str(e)[:200]}
+    report['checks'].append(check)
+    if kind=='codes':
+     reviewed=reviewed_codes(cfg,src)
+     if reviewed:
+      keys={r['code'] for r in reviewed}
+      rows=[r for r in rows if r['source']!=src[1] or r['code'] not in keys]+reviewed
+      reviewed_keys.update((r['source'],r['code']) for r in reviewed)
+      check['web_review']={'method':'public_web_search','checked_at':reviewed[0]['observed_at'],'count':len(reviewed)}
+      success=True
+  for r in rows: r['stale']=(r['source'],r.get('code')) not in reviewed_keys if r.get('method')=='public_web_search' else r['observed_at']!=NOW
   items=merge_codes(rows) if kind=='codes' else sorted(rows,key=lambda r:(r['region'],r['diamonds'],r['stale'],r['stock']!='in_stock',r['price_try'] is None,r['price_try'] or float('inf')))
   payload={'checked_at':NOW,'last_success_at':NOW if success else old.get('last_success_at'),'raw_items':rows,'items':items,'fx_date':fx.get('date') if kind=='prices' else None}
   if kind=='codes':
