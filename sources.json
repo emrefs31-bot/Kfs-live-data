@@ -108,5 +108,65 @@
     "oyunfor.com",
     "knightpin.com"
   ],
-  "track_prices": false
+  "track_prices": false,
+  "web_reviews": {
+    "MrGuider": {
+      "source": "https://www.mrguider.org/codes/kung-fu-saga-codes/",
+      "method": "public_web_search",
+      "checked_at": "2026-12-19T20:59:44Z",
+      "page_checked_on": "2026-12-19",
+      "items": [
+        {
+          "code": "7grmcbiii3nr",
+          "status": "reported_active",
+          "source_added_at": "2026-12-11"
+        },
+        {
+          "code": "minuw6j4mlma",
+          "status": "reported_active",
+          "source_added_at": "2026-12-04"
+        },
+        {
+          "code": "zijvdzuo35ez",
+          "status": "reported_active",
+          "source_added_at": "2026-11-13"
+        },
+        {
+          "code": "11Nov",
+          "status": "reported_active",
+          "source_added_at": "2026-11-09"
+        },
+        {
+          "code": "10Oct",
+          "status": "reported_active",
+          "source_added_at": "2026-10-01"
+        },
+        {
+          "code": "lzi2vyrgaoz8",
+          "status": "reported_active",
+          "source_added_at": "2026-09-18"
+        },
+        {
+          "code": "ycx31hfm9v22",
+          "status": "reported_active",
+          "source_added_at": "2026-09-18"
+        },
+        {
+          "code": "11h3ozlq43ej",
+          "status": "reported_active",
+          "source_added_at": "2026-09-11"
+        },
+        {
+          "code": "itz5cxdryo1r",
+          "status": "reported_active",
+          "source_added_at": "2026-09-04"
+        },
+        {
+          "code": "09Sep",
+          "status": "reported_active",
+          "source_added_at": "2026-09-01"
+        }
+      ]
+    }
+  }
 }
