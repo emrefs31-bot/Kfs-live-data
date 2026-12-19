@@ -1,6 +1,6 @@
 {
-  "version": "2.1",
-  "checked_at": "2026-12-19T16:27:58.561454+00:00",
+  "version": "2.2",
+  "checked_at": "2026-12-19T16:37:06.746205+00:00",
   "checks": [
     {
       "source": "https://kabasakalonline.com/tr/kung-fu-saga/elmas",
@@ -34,28 +34,33 @@
     },
     {
       "source": "https://epicbase.com.tr/epin?oyun=kung-fu-saga",
-      "ok": false,
-      "error": "HTTPSConnectionPool(host='epicbase.com.tr', port=443): Read timed out. (read timeout=15)"
+      "ok": true,
+      "count": 9
     },
     {
       "source": "https://ulasgame.com.tr/kung-fu-saga-satin-al",
-      "ok": false,
-      "error": "No records parsed"
+      "ok": true,
+      "count": 9
     },
     {
       "source": "https://www.epindigital.com/kung-fu-saga-elmas-c-172",
-      "ok": false,
-      "error": "No records parsed"
+      "ok": true,
+      "count": 8
     },
     {
       "source": "https://www.zeyrekstore.com/tr/kung-fu-saga-elmas",
-      "ok": false,
-      "error": "No records parsed"
+      "ok": true,
+      "count": 1
     },
     {
-      "source": "https://epinovasystems.com/arama?q=kung+fu+saga",
-      "ok": false,
-      "error": "404 Client Error: Not Found for url: https://www.epinovasystems.com/arama?q=kung+fu+saga"
+      "source": "https://ulasgame.com.tr/en/kung-fu-saga-satin-al",
+      "ok": true,
+      "count": 9
+    },
+    {
+      "source": "https://www.mas4games.com/kung-fu-saga",
+      "ok": true,
+      "count": 9
     },
     {
       "source": "https://www.mrguider.org/codes/kung-fu-saga-codes/",
@@ -72,5 +77,9 @@
       "ok": true,
       "count": 31
     }
-  ]
+  ],
+  "summary": {
+    "successful": 9,
+    "failed": 6
+  }
 }

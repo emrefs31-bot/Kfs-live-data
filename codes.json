@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-19T16:27:58.561454+00:00",
-  "last_success_at": "2026-12-19T16:27:58.561454+00:00",
+  "checked_at": "2026-12-19T16:37:06.746205+00:00",
+  "last_success_at": "2026-12-19T16:37:06.746205+00:00",
   "raw_items": [
     {
       "code": "10Oct",
@@ -10,7 +10,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -21,7 +21,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -32,7 +32,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -43,7 +43,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -54,7 +54,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -65,7 +65,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -76,7 +76,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -87,7 +87,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -98,7 +98,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -109,7 +109,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -120,7 +120,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -131,7 +131,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -142,7 +142,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -153,7 +153,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -164,7 +164,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -175,7 +175,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -186,7 +186,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -197,7 +197,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -208,7 +208,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -219,7 +219,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -230,7 +230,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -241,7 +241,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -252,7 +252,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -263,7 +263,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -274,7 +274,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -285,7 +285,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -296,7 +296,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -307,7 +307,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -318,7 +318,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -329,7 +329,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -340,7 +340,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -351,7 +351,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -362,7 +362,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -373,7 +373,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -384,7 +384,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -395,7 +395,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -406,7 +406,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -417,7 +417,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -428,7 +428,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -439,7 +439,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -450,7 +450,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -461,7 +461,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -472,7 +472,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -483,7 +483,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -494,7 +494,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -505,7 +505,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -516,7 +516,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -527,7 +527,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -538,7 +538,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -549,7 +549,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -560,7 +560,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -571,7 +571,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -582,7 +582,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -593,7 +593,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -604,7 +604,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -615,7 +615,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -626,7 +626,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -637,7 +637,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -648,7 +648,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -659,7 +659,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -670,7 +670,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -681,7 +681,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -692,7 +692,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -703,7 +703,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -714,7 +714,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -725,7 +725,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -736,7 +736,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -747,7 +747,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -758,7 +758,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -769,7 +769,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -780,7 +780,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -791,7 +791,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -802,7 +802,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -813,7 +813,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -824,7 +824,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -835,7 +835,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -846,7 +846,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -857,7 +857,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -868,7 +868,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -879,7 +879,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -890,7 +890,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -901,7 +901,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -912,7 +912,7 @@
       "status": "reported_expired",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -923,7 +923,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -934,7 +934,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -945,7 +945,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -956,7 +956,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -967,7 +967,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -978,7 +978,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -989,7 +989,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1000,7 +1000,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1011,7 +1011,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1022,7 +1022,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1033,7 +1033,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1044,7 +1044,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1055,7 +1055,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1066,7 +1066,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1077,7 +1077,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1088,7 +1088,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1099,7 +1099,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1110,7 +1110,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1121,7 +1121,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1132,7 +1132,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1143,7 +1143,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1154,7 +1154,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1165,7 +1165,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1176,7 +1176,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1187,7 +1187,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1198,7 +1198,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1209,7 +1209,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1220,7 +1220,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1231,7 +1231,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1242,7 +1242,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     },
     {
@@ -1253,7 +1253,7 @@
       "status": "reported_active",
       "region": "unknown",
       "expires_at": null,
-      "observed_at": "2026-12-19T16:27:58.561454+00:00",
+      "observed_at": "2026-12-19T16:37:06.746205+00:00",
       "stale": false
     }
   ],
@@ -1270,13 +1270,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "1cgs3pqi57jd",
@@ -1290,7 +1292,7 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         },
         {
@@ -1301,13 +1303,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
     },
     {
       "code": "2024Lunar",
@@ -1321,13 +1325,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "2024XMAS",
@@ -1341,13 +1347,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "2025LABOR",
@@ -1361,13 +1369,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "24Valentine",
@@ -1381,13 +1391,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "2f7kwjov",
@@ -1401,13 +1413,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "2y8j93toiwhv",
@@ -1421,13 +1435,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "2zzp3ardrwpp",
@@ -1441,13 +1457,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "32n9hl47u",
@@ -1461,13 +1479,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "47f1xd1cs7ov",
@@ -1481,7 +1501,7 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         },
         {
@@ -1492,13 +1512,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
     },
     {
       "code": "47k7dnqyd",
@@ -1512,13 +1534,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "4l21inzo23ya",
@@ -1532,7 +1556,7 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         },
         {
@@ -1543,13 +1567,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
     },
     {
       "code": "5oc6ol7xif97",
@@ -1563,13 +1589,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "6hgccgur",
@@ -1583,7 +1611,7 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         },
         {
@@ -1594,13 +1622,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
     },
     {
       "code": "6je3ticfk",
@@ -1614,13 +1644,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "7cwhhonb",
@@ -1634,13 +1666,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "7hy1h8n7jb7w",
@@ -1654,13 +1688,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "7u1sg2ckn4gk",
@@ -1674,13 +1710,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "9vn79s47yd1o",
@@ -1694,13 +1732,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "AUTUMN24",
@@ -1714,13 +1754,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "AUTUMN25",
@@ -1734,13 +1776,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "BFF777",
@@ -1754,13 +1798,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "CHILD0601",
@@ -1774,13 +1820,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "CM777",
@@ -1794,13 +1842,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "CNYJOY26",
@@ -1814,13 +1864,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "DRAGONBOAT2025",
@@ -1834,13 +1886,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "DUANWU2025",
@@ -1854,13 +1908,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "Easter24",
@@ -1874,13 +1930,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "GIFT777",
@@ -1894,13 +1952,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "HAPPYJUNE2025",
@@ -1914,13 +1974,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "KF200M",
@@ -1934,13 +1996,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "KFSXMAS23",
@@ -1954,13 +2018,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "KungFu2025",
@@ -1974,13 +2040,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "LOVEMOM",
@@ -1994,7 +2062,7 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         },
         {
@@ -2005,13 +2073,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
     },
     {
       "code": "MAYGIFT2025",
@@ -2025,13 +2095,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "NEWYEAR2024",
@@ -2045,13 +2117,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "REDLUCK26",
@@ -2065,13 +2139,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "ST777",
@@ -2085,13 +2161,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "THANKS24",
@@ -2105,13 +2183,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "Thanks23",
@@ -2125,13 +2205,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "VIP777",
@@ -2145,13 +2227,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "WELCOME",
@@ -2165,13 +2249,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "Women24",
@@ -2185,13 +2271,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "a9s4z24e",
@@ -2205,13 +2293,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "acqr7698e2v3",
@@ -2225,7 +2315,7 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         },
         {
@@ -2236,13 +2326,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
     },
     {
       "code": "adm8k1z",
@@ -2256,13 +2348,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "ah9p547z93w6",
@@ -2276,13 +2370,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "bntgra5j",
@@ -2296,13 +2392,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "bonus51",
@@ -2316,7 +2414,7 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         },
         {
@@ -2327,13 +2425,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
     },
     {
       "code": "c8p99nh9z",
@@ -2347,13 +2447,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "clzk9qw53ccn",
@@ -2367,7 +2469,7 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         },
         {
@@ -2378,13 +2480,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
     },
     {
       "code": "cxrmbltbpp7l",
@@ -2398,13 +2502,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "ea7kg33",
@@ -2418,13 +2524,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "ebm4srb44cux",
@@ -2438,13 +2546,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "ec38lcjg",
@@ -2458,13 +2568,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "edirwmufdigs",
@@ -2478,7 +2590,7 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         },
         {
@@ -2489,13 +2601,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "ew5dr9gky6yy",
@@ -2509,13 +2623,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "f6r9c9mha6sf",
@@ -2529,13 +2645,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "f924tpx5u",
@@ -2549,13 +2667,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "fz84ge76",
@@ -2569,7 +2689,7 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         },
         {
@@ -2580,13 +2700,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
     },
     {
       "code": "gsz6dbqet7gr",
@@ -2600,7 +2722,7 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         },
         {
@@ -2611,13 +2733,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
     },
     {
       "code": "halloween23",
@@ -2631,13 +2755,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "hzwgu2y3t81h",
@@ -2651,13 +2777,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "id8zfx8",
@@ -2671,13 +2799,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "itz5cxdryo1r",
@@ -2691,13 +2821,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "kjm1w17ybxy4",
@@ -2711,13 +2843,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "l7wr724xf",
@@ -2731,13 +2865,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "lfgkam3t1a2k",
@@ -2751,13 +2887,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "mhqo937qav87",
@@ -2771,7 +2909,7 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         },
         {
@@ -2782,13 +2920,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
     },
     {
       "code": "mkpwo85k",
@@ -2802,13 +2942,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "mm8cxt1rjuzc",
@@ -2822,7 +2964,7 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         },
         {
@@ -2833,13 +2975,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
     },
     {
       "code": "mtl7iefxh9d9",
@@ -2853,7 +2997,7 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         },
         {
@@ -2864,13 +3008,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
     },
     {
       "code": "p56b4sa9iuvz",
@@ -2884,13 +3030,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "pesru6lw",
@@ -2904,13 +3052,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "pgvwdlx2nya9",
@@ -2924,7 +3074,7 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         },
         {
@@ -2935,13 +3085,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
     },
     {
       "code": "qbe2wihs",
@@ -2955,13 +3107,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "r4n971eox",
@@ -2975,13 +3129,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "r58br82hhyg8",
@@ -2995,13 +3151,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "r5issidpm27z",
@@ -3015,7 +3173,7 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         },
         {
@@ -3026,13 +3184,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
     },
     {
       "code": "s1ykc2wmpvxm",
@@ -3046,13 +3206,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "sbzac3dt",
@@ -3066,13 +3228,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "t4m4iqm62xkb",
@@ -3086,7 +3250,7 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         },
         {
@@ -3097,13 +3261,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
     },
     {
       "code": "ty8aenp4myo1",
@@ -3117,7 +3283,7 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         },
         {
@@ -3128,13 +3294,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
     },
     {
       "code": "u897psac9clb",
@@ -3148,13 +3316,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "ua97mqqt",
@@ -3168,13 +3338,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "vozr6a4wgevf",
@@ -3188,13 +3360,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "wcyvdpjw",
@@ -3208,13 +3382,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "wzwje54zyugq",
@@ -3228,13 +3404,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "ycx31hfm9v22",
@@ -3248,13 +3426,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "yearsnake",
@@ -3268,13 +3448,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "yjq6sp55r56m",
@@ -3288,13 +3470,15 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 1
+      "source_count": 1,
+      "fresh_source_count": 1,
+      "verified_in_game": false
     },
     {
       "code": "ykcqsct13p5o",
@@ -3308,7 +3492,7 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         },
         {
@@ -3319,13 +3503,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
     },
     {
       "code": "zyevj61s3vkh",
@@ -3339,7 +3525,7 @@
           "status": "reported_expired",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         },
         {
@@ -3350,13 +3536,15 @@
           "status": "reported_active",
           "region": "unknown",
           "expires_at": null,
-          "observed_at": "2026-12-19T16:27:58.561454+00:00",
+          "observed_at": "2026-12-19T16:37:06.746205+00:00",
           "stale": false
         }
       ],
       "region": "unknown",
       "expires_at": null,
-      "source_count": 2
+      "source_count": 2,
+      "fresh_source_count": 2,
+      "verified_in_game": false
     }
   ],
   "fx_date": null
