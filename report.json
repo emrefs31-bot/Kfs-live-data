@@ -1,27 +1,17 @@
 {
   "environment": "github-actions",
   "version": "2.4",
-  "checked_at": "2026-12-19T17:25:05.378575+00:00",
+  "checked_at": "2026-12-19T18:28:50.642005+00:00",
   "checks": [
     {
       "source": "https://kabasakalonline.com/tr/kung-fu-saga/elmas",
       "name": "Kabasakal",
       "kind": "prices",
-      "ok": true,
-      "verified": 9,
-      "last_seen": "2026-12-19T17:27:52.710048+00:00",
-      "primary_failure": {
-        "reason": "access_denied",
-        "error": "403 Client Error: Forbidden for url: https://kabasakalonline.com/tr/kung-fu-saga/elmas"
-      },
-      "count": 9,
-      "secondary": {
-        "name": "Kabasakal",
-        "source": "https://kabasakalonline.com/tr/kung-fu-saga/elmas",
-        "checked_at": "2026-12-19T17:27:52.710048+00:00",
-        "ok": true,
-        "count": 9
-      }
+      "ok": false,
+      "reason": "access_denied",
+      "error": "403 Client Error: Forbidden for url: https://kabasakalonline.com/tr/kung-fu-saga/elmas",
+      "verified": 0,
+      "last_seen": "2026-12-19T17:27:52.710048+00:00"
     },
     {
       "source": "https://www.inovapin.com/kung-fu-saga-elmas-c-109",
@@ -31,7 +21,7 @@
       "count": 1,
       "pending_diamonds": [],
       "verified": 0,
-      "last_seen": "2026-12-19T17:25:05.378575+00:00"
+      "last_seen": "2026-12-19T18:28:50.642005+00:00"
     },
     {
       "source": "https://www.epngame.com/oyun/kung-fu-saga/kung-fu-saga-elmas",
@@ -41,7 +31,7 @@
       "count": 9,
       "pending_diamonds": [],
       "verified": 0,
-      "last_seen": "2026-12-19T17:25:05.378575+00:00"
+      "last_seen": "2026-12-19T18:28:50.642005+00:00"
     },
     {
       "source": "https://epinovasystems.com/arama?q=kung+fu+saga",
@@ -51,38 +41,17 @@
       "reason": "not_found",
       "error": "404 Client Error: Not Found for url: https://www.epinovasystems.com/arama?q=kung+fu+saga",
       "verified": 0,
-      "last_seen": null,
-      "secondary": {
-        "name": "Epinova",
-        "source": "https://epinovasystems.com/arama?q=kung+fu+saga",
-        "checked_at": "2026-12-19T17:33:51.248224+00:00",
-        "catalog": "https://www.epinovasystems.com/sitemaps/kategoriler/sitemap.xml",
-        "categories": 1,
-        "candidates": [],
-        "ok": false,
-        "reason": "not_listed_in_category_map"
-      }
+      "last_seen": null
     },
     {
       "source": "https://www.bynogame.com/tr/kung-fu-saga-c-416",
       "name": "ByNoGame",
       "kind": "prices",
-      "ok": true,
+      "ok": false,
+      "reason": "access_denied",
+      "error": "403 Client Error: Forbidden for url: https://www.bynogame.com/tr/kung-fu-saga-c-416",
       "verified": 0,
-      "last_seen": "2026-12-19T17:31:54.541445+00:00",
-      "secondary": {
-        "name": "ByNoGame",
-        "source": "https://www.bynogame.com/tr/kung-fu-saga-c-416",
-        "checked_at": "2026-12-19T17:27:52.710048+00:00",
-        "ok": false,
-        "reason": "access_denied"
-      },
-      "primary_failure": {
-        "reason": "access_denied",
-        "error": "403 Client Error: Forbidden for url: https://www.bynogame.com/tr/kung-fu-saga-c-416"
-      },
-      "origin": "browser",
-      "count": 6
+      "last_seen": "2026-12-19T17:31:54.541445+00:00"
     },
     {
       "source": "https://www.noepin.com/kung-fu-saga-elmas-c-161",
@@ -92,36 +61,17 @@
       "reason": "network_error",
       "error": "HTTPSConnectionPool(host='www.noepin.com', port=443): Max retries exceeded with url: /robots.txt (Caused by NameResolutionError(\"HTTPSConnection(host='www.noepin.com', port=443): Failed to resolve 'ww",
       "verified": 0,
-      "last_seen": null,
-      "secondary": {
-        "name": "Noepin",
-        "source": "https://www.noepin.com/kung-fu-saga-elmas-c-161",
-        "checked_at": "2026-12-19T17:33:51.248224+00:00",
-        "ok": false,
-        "reason": "service_unavailable",
-        "http_status": 503,
-        "stage": "robots"
-      }
+      "last_seen": null
     },
     {
       "source": "https://epicbase.com.tr/epin?oyun=kung-fu-saga",
       "name": "Epicbase",
       "kind": "prices",
       "ok": true,
-      "verified": 0,
-      "last_seen": "2026-12-19T17:27:52.710048+00:00",
-      "primary_failure": {
-        "reason": "network_error",
-        "error": "HTTPSConnectionPool(host='epicbase.com.tr', port=443): Max retries exceeded with url: /robots.txt (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='epicbase.com.tr', port=443): Read timed out. (r"
-      },
       "count": 9,
-      "secondary": {
-        "name": "Epicbase",
-        "source": "https://epicbase.com.tr/epin?oyun=kung-fu-saga",
-        "checked_at": "2026-12-19T17:27:52.710048+00:00",
-        "ok": true,
-        "count": 9
-      }
+      "pending_diamonds": [],
+      "verified": 0,
+      "last_seen": "2026-12-19T18:28:50.642005+00:00"
     },
     {
       "source": "https://ulasgame.com.tr/kung-fu-saga-satin-al",
@@ -131,7 +81,7 @@
       "count": 9,
       "pending_diamonds": [],
       "verified": 0,
-      "last_seen": "2026-12-19T17:25:05.378575+00:00"
+      "last_seen": "2026-12-19T18:28:50.642005+00:00"
     },
     {
       "source": "https://www.epindigital.com/kung-fu-saga-elmas-c-172",
@@ -141,7 +91,7 @@
       "count": 8,
       "pending_diamonds": [],
       "verified": 0,
-      "last_seen": "2026-12-19T17:25:05.378575+00:00"
+      "last_seen": "2026-12-19T18:28:50.642005+00:00"
     },
     {
       "source": "https://www.zeyrekstore.com/tr/kung-fu-saga-elmas",
@@ -151,7 +101,7 @@
       "count": 1,
       "pending_diamonds": [],
       "verified": 0,
-      "last_seen": "2026-12-19T17:25:05.378575+00:00"
+      "last_seen": "2026-12-19T18:28:50.642005+00:00"
     },
     {
       "source": "https://www.mas4games.com/kung-fu-saga",
@@ -161,7 +111,7 @@
       "count": 9,
       "pending_diamonds": [],
       "verified": 9,
-      "last_seen": "2026-12-19T17:25:05.378575+00:00"
+      "last_seen": "2026-12-19T18:28:50.642005+00:00"
     },
     {
       "source": "https://www.mrguider.org/codes/kung-fu-saga-codes/",
@@ -169,14 +119,7 @@
       "kind": "codes",
       "ok": false,
       "reason": "access_denied",
-      "error": "403 Client Error: Forbidden for url: https://www.mrguider.org/robots.txt",
-      "secondary": {
-        "checked_at": "2026-12-19T17:33:51.248224+00:00",
-        "ok": false,
-        "reason": "access_denied",
-        "http_status": 403,
-        "stage": "robots"
-      }
+      "error": "403 Client Error: Forbidden for url: https://www.mrguider.org/robots.txt"
     },
     {
       "source": "https://gamepretty.com/kung-fu-saga-codes/",
@@ -204,15 +147,14 @@
     }
   ],
   "prices": {
-    "fresh": 61,
-    "verified": 18,
-    "stale": 0
+    "fresh": 46,
+    "verified": 9,
+    "stale": 15
   },
   "discovery": "enabled",
   "summary": {
-    "successful": 12,
-    "failed": 3
+    "successful": 10,
+    "failed": 5
   },
-  "status": "partial",
-  "secondary_checked_at": "2026-12-19T17:33:51.248224+00:00"
+  "status": "partial"
 }
