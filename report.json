@@ -1,6 +1,6 @@
 {
   "version": "2.2",
-  "checked_at": "2026-12-19T16:37:06.746205+00:00",
+  "checked_at": "2026-12-19T17:05:44.589847+00:00",
   "checks": [
     {
       "source": "https://kabasakalonline.com/tr/kung-fu-saga/elmas",
@@ -18,9 +18,9 @@
       "count": 9
     },
     {
-      "source": "https://epinovasystems.com/kategori/kungfu-saga",
+      "source": "https://epinovasystems.com/arama?q=kung+fu+saga",
       "ok": false,
-      "error": "404 Client Error: Not Found for url: https://www.epinovasystems.com/kategori/kungfu-saga"
+      "error": "404 Client Error: Not Found for url: https://www.epinovasystems.com/arama?q=kung+fu+saga"
     },
     {
       "source": "https://www.bynogame.com/tr/kung-fu-saga-c-416",
@@ -53,11 +53,6 @@
       "count": 1
     },
     {
-      "source": "https://ulasgame.com.tr/en/kung-fu-saga-satin-al",
-      "ok": true,
-      "count": 9
-    },
-    {
       "source": "https://www.mas4games.com/kung-fu-saga",
       "ok": true,
       "count": 9
@@ -79,7 +74,7 @@
     }
   ],
   "summary": {
-    "successful": 9,
+    "successful": 8,
     "failed": 6
   }
 }
