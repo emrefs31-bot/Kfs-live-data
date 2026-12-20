@@ -4,7 +4,12 @@
       "url": "https://www.facebook.com/youtube/",
       "domain": "facebook.com",
       "status": "review_required"
+    },
+    {
+      "url": "https://kfsaga.wattgaming.com/",
+      "domain": "wattgaming.com",
+      "status": "review_required"
     }
   ],
-  "checked_at": "2026-12-19T21:01:18.175019+00:00"
+  "checked_at": "2026-12-20T12:10:58.496504+00:00"
 }
