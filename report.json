@@ -1,21 +1,16 @@
 {
   "environment": "github-actions",
   "version": "2.5",
-  "checked_at": "2026-12-20T12:10:58.496504+00:00",
+  "checked_at": "2026-12-21T15:12:36.971624+00:00",
   "checks": [
     {
       "source": "https://www.mrguider.org/codes/kung-fu-saga-codes/",
       "name": "MrGuider",
       "kind": "codes",
       "ok": false,
-      "reason": "daily_cooldown",
-      "error": "Daily direct request cooldown",
-      "web_review": {
-        "method": "public_web_search",
-        "checked_at": "2026-12-19T20:59:44Z",
-        "count": 10
-      },
-      "direct_attempt_at": "2026-12-19T21:07:09.174542+00:00"
+      "reason": "access_denied",
+      "error": "403 Client Error: Forbidden for url: https://www.mrguider.org/robots.txt",
+      "direct_attempt_at": "2026-12-21T15:12:36.971624+00:00"
     },
     {
       "source": "https://gamepretty.com/kung-fu-saga-codes/",
