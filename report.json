@@ -1,7 +1,7 @@
 {
   "environment": "github-actions",
   "version": "2.5",
-  "checked_at": "2026-12-30T14:16:26.575739+00:00",
+  "checked_at": "2026-12-31T14:29:17.186553+00:00",
   "checks": [
     {
       "source": "https://www.mrguider.org/codes/kung-fu-saga-codes/",
@@ -10,7 +10,7 @@
       "ok": false,
       "reason": "access_denied",
       "error": "403 Client Error: Forbidden for url: https://www.mrguider.org/codes/kung-fu-saga-codes/",
-      "direct_attempt_at": "2026-12-30T14:16:26.575739+00:00"
+      "direct_attempt_at": "2026-12-31T14:29:17.186553+00:00"
     },
     {
       "source": "https://gamepretty.com/kung-fu-saga-codes/",
@@ -33,7 +33,7 @@
       "name": "UCNGame",
       "kind": "codes",
       "ok": true,
-      "count": 136,
+      "count": 137,
       "pending_diamonds": []
     },
     {
